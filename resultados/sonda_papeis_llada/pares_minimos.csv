@@ -1,0 +1,63 @@
+modelo,conjunto,char,status,tipo,reservado,sem_n_ouro,sem_n_pred,sem_n_ok,fon_n_ouro,fon_n_pred,fon_n_ok,sem_ouro,sem_pred,sem_ok,fon_ouro,fon_pred,fon_ok
+llada-8b-instruct,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+llada-8b-instruct,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,日,False,日,氵,False,,,
+llada-8b-instruct,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,口,False,讠,扌,False,,,
+llada-8b-instruct,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,羽,False,虫,虫,True,,,
+llada-8b-instruct,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,易,False,氵,氵,True,工,易,False
+llada-8b-instruct,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,圭,False,氵,氵,True,可,圭,False
+llada-8b-instruct,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+llada-8b-instruct,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,木,False,氵,氵,True,巟,木,False
+llada-8b-instruct,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,虫,False,扌,扌,True,莫,虫,False
+llada-8b-instruct,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,隹,False,木,木,True,莫,隹,False
+llada-8b-instruct,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,氵,False,"TMB/<旦,大,巾>",彡,False,艹,氵,False,,,
+llada-8b-instruct,fonetico_com_sentido_加,枷,ok,形声,False,木,扌,False,加,木,False,木,扌,False,,,
+llada-8b-instruct,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llada-8b-instruct,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,犬,False,,,,贝,木,False
+llada-8b-instruct,mesmo_fonetico_叕,辍,ok,形声,False,车,扌,False,叕,寸,False,车,扌,False,叕,寸,False
+llada-8b-instruct,mesmo_fonetico_叕,啜,ok,形声,False,口,扌,False,叕,木,False,口,扌,False,叕,木,False
+llada-8b-instruct,mesmo_fonetico_叕,掇,mais de um token,,,,,,,,,,,,,,
+llada-8b-instruct,mesmo_fonetico_叕,裰,mais de um token,,,,,,,,,,,,,,
+llada-8b-instruct,mesmo_fonetico_古,故,ok,形声,True,攵,亻,False,古,口,False,攵,亻,False,古,口,False
+llada-8b-instruct,mesmo_fonetico_古,胡,ok,形声,False,月,口,False,古,木,False,月,口,False,古,木,False
+llada-8b-instruct,mesmo_fonetico_古,辜,ok,形声,False,幸,氵,False,古,每,False,幸,氵,False,古,力,False
+llada-8b-instruct,mesmo_fonetico_古,枯,ok,形声,False,木,氵,False,古,隹,False,木,氵,False,古,木,False
+llada-8b-instruct,mesmo_fonetico_方,坊,ok,形声,True,土,木,False,方,土,False,土,木,False,方,土,False
+llada-8b-instruct,mesmo_fonetico_方,芳,ok,形声,False,艹,艹,True,方,彡,False,艹,艹,True,方,彡,False
+llada-8b-instruct,mesmo_fonetico_方,房,ok,形声,False,户,月,False,方,月,False,户,月,False,方,月,False
+llada-8b-instruct,mesmo_fonetico_方,肪,ok,形声,False,月,月,True,方,月,False,月,月,True,方,月,False
+llada-8b-instruct,mesmo_fonetico_令,玲,ok,形声,False,王,艹,False,令,彡,False,王,艹,False,令,彡,False
+llada-8b-instruct,mesmo_fonetico_令,零,ok,形声,False,雨,亻,False,令,口,False,雨,亻,False,令,口,False
+llada-8b-instruct,mesmo_fonetico_令,蛉,mais de um token,,,,,,,,,,,,,,
+llada-8b-instruct,mesmo_fonetico_令,岭,ok,形声,False,山,氵,False,令,木,False,山,氵,False,令,木,False
+llada-8b-instruct,mesmo_fonetico_巴,耙,ok,形声,False,耒,扌,False,巴,木,False,耒,扌,False,巴,木,False
+llada-8b-instruct,mesmo_fonetico_巴,芭,ok,形声,False,艹,木,False,巴,白,False,艹,木,False,巴,白,False
+llada-8b-instruct,mesmo_fonetico_巴,靶,ok,形声,False,革,木,False,巴,圭,False,革,木,False,巴,圭,False
+llada-8b-instruct,mesmo_fonetico_巴,吧,ok,形声,False,口,口,True,巴,马,False,口,口,True,巴,马,False
+llada-8b-instruct,mesmo_fonetico_艮,根,ok,形声,False,木,木,True,艮,口,False,木,木,True,艮,口,False
+llada-8b-instruct,mesmo_fonetico_艮,眼,ok,形声,False,目,月,False,艮,月,False,目,月,False,艮,月,False
+llada-8b-instruct,mesmo_fonetico_艮,跟,ok,形声,False,𧾷,扌,False,艮,口,False,𧾷,扌,False,艮,口,False
+llada-8b-instruct,mesmo_fonetico_艮,很,ok,形声,True,彳,口,False,艮,取,False,彳,口,False,艮,马,False
+llada-8b-instruct,mesmo_semantico_木,橡,ok,形声,False,木,木,True,象,土,False,木,木,True,象,土,False
+llada-8b-instruct,mesmo_semantico_木,枯,ok,形声,False,木,氵,False,古,隹,False,木,氵,False,古,木,False
+llada-8b-instruct,mesmo_semantico_木,棱,ok,形声,False,木,木,True,夌,隹,False,木,木,True,夌,隹,False
+llada-8b-instruct,mesmo_semantico_木,橘,ok,形声,True,木,木,True,矞,月,False,木,木,True,矞,月,False
+llada-8b-instruct,mesmo_semantico_艹,芬,ok,形声,False,艹,口,False,分,口,False,艹,口,False,分,口,False
+llada-8b-instruct,mesmo_semantico_艹,芒,ok,形声,False,艹,艹,True,亡,皮,False,艹,艹,True,亡,皮,False
+llada-8b-instruct,mesmo_semantico_艹,荒,ok,形声,False,艹,氵,False,巟,木,False,艹,氵,False,巟,木,False
+llada-8b-instruct,mesmo_semantico_艹,苫,mais de um token,,,,,,,,,,,,,,
+llada-8b-instruct,mesmo_semantico_辶,遏,ok,形声,False,辶,氵,False,曷,口,False,辶,氵,False,曷,口,False
+llada-8b-instruct,mesmo_semantico_辶,造,ok,形声,False,辶,扌,False,告,寸,False,辶,扌,False,告,寸,False
+llada-8b-instruct,mesmo_semantico_辶,逃,ok,形声,True,辶,扌,False,兆,木,False,辶,扌,False,兆,木,False
+llada-8b-instruct,mesmo_semantico_辶,逮,ok,形声,False,辶,扌,False,隶,木,False,辶,扌,False,隶,木,False
+llada-8b-instruct,mesmo_semantico_月,胧,ok,形声,True,月,氵,False,龙,龙,True,月,氵,False,龙,龙,True
+llada-8b-instruct,mesmo_semantico_月,肪,ok,形声,False,月,月,True,方,月,False,月,月,True,方,月,False
+llada-8b-instruct,mesmo_semantico_月,臊,mais de um token,,,,,,,,,,,,,,
+llada-8b-instruct,mesmo_semantico_月,脓,ok,形声,False,月,氵,False,农,隹,False,月,氵,False,农,隹,False
+llada-8b-instruct,mesmo_semantico_纟,纪,ok,形声,False,纟,木,False,己,易,False,纟,木,False,己,易,False
+llada-8b-instruct,mesmo_semantico_纟,绅,ok,形声,False,纟,亻,False,申,月,False,纟,亻,False,申,月,False
+llada-8b-instruct,mesmo_semantico_纟,纹,ok,形声,False,纟,木,False,文,月,False,纟,木,False,文,月,False
+llada-8b-instruct,mesmo_semantico_纟,纫,ok,形声,False,纟,艹,False,刃,心,False,纟,艹,False,刃,心,False
+llada-8b-instruct,mesmo_semantico_钅,钾,ok,形声,False,钅,木,False,甲,孟,False,钅,木,False,甲,贝,False
+llada-8b-instruct,mesmo_semantico_钅,锅,ok,形声,False,钅,氵,False,呙,丁,False,钅,氵,False,呙,木,False
+llada-8b-instruct,mesmo_semantico_钅,钢,ok,形声,False,钅,木,False,冈,夋,False,钅,木,False,冈,力,False
+llada-8b-instruct,mesmo_semantico_钅,钞,ok,形声,False,钅,扌,False,少,肖,False,钅,扌,False,少,肖,False

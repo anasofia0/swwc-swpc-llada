@@ -1,0 +1,309 @@
+modelo,conjunto,char,status,tipo,reservado,sem_n_ouro,sem_n_pred,sem_n_ok,fon_n_ouro,fon_n_pred,fon_n_ok,sem_ouro,sem_pred,sem_ok,fon_ouro,fon_pred,fon_ok
+llada-8b-instruct,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+llada-8b-instruct,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,日,False,日,氵,False,,,
+llada-8b-instruct,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,口,False,讠,扌,False,,,
+llada-8b-instruct,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,羽,False,虫,虫,True,,,
+llada-8b-instruct,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,易,False,氵,氵,True,工,易,False
+llada-8b-instruct,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,古,False,氵,氵,True,可,圭,False
+llada-8b-instruct,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+llada-8b-instruct,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,木,False
+llada-8b-instruct,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,虫,False,扌,扌,True,莫,虫,False
+llada-8b-instruct,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,隹,False,木,木,True,莫,隹,False
+llada-8b-instruct,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,氵,False,"TMB/<旦,大,巾>",彡,False,艹,氵,False,,,
+llada-8b-instruct,fonetico_com_sentido_加,枷,ok,形声,False,木,扌,False,加,木,False,木,扌,False,,,
+llada-8b-instruct,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llada-8b-instruct,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,犬,False,,,,贝,木,False
+dream-7b-instruct,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+dream-7b-instruct,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,日,False,日,氵,False,,,
+dream-7b-instruct,mesmo_fonetico_青,请,ok,形声,False,讠,阝,False,青,口,False,讠,阝,False,,,
+dream-7b-instruct,mesmo_fonetico_青,蜻,ok,形声,False,虫,氵,False,青,羽,False,虫,氵,False,,,
+dream-7b-instruct,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,日,False,氵,氵,True,工,日,False
+dream-7b-instruct,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,日,False,氵,氵,True,可,日,False
+dream-7b-instruct,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+dream-7b-instruct,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,隹,False,氵,氵,True,巟,隹,False
+dream-7b-instruct,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,卜,False,扌,扌,True,莫,卜,False
+dream-7b-instruct,fonetico_com_sentido_莫,模,ok,形声,True,木,氵,False,莫,隹,False,木,氵,False,莫,隹,False
+dream-7b-instruct,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",寸,False,艹,木,False,,,
+dream-7b-instruct,fonetico_com_sentido_加,枷,ok,形声,False,木,口,False,加,包,False,木,口,False,,,
+dream-7b-instruct,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+dream-7b-instruct,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,贝,True,,,,贝,贝,True
+llada-moe-7b-a1b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+llada-moe-7b-a1b,mesmo_fonetico_青,晴,ok,形声,False,日,日,True,青,木,False,日,日,True,,,
+llada-moe-7b-a1b,mesmo_fonetico_青,请,ok,形声,False,讠,口,False,青,口,False,讠,口,False,,,
+llada-moe-7b-a1b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,木,False,虫,虫,True,,,
+llada-moe-7b-a1b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,寸,False,氵,氵,True,工,寸,False
+llada-moe-7b-a1b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,日,False,氵,氵,True,可,日,False
+llada-moe-7b-a1b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,口,False,氵,氵,True,先,易,False
+llada-moe-7b-a1b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,木,False,氵,氵,True,巟,木,False
+llada-moe-7b-a1b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,木,False,扌,扌,True,莫,隹,False
+llada-moe-7b-a1b,fonetico_com_sentido_莫,模,ok,形声,True,木,亻,False,莫,页,False,木,亻,False,莫,页,False
+llada-moe-7b-a1b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",日,False,艹,木,False,,,
+llada-moe-7b-a1b,fonetico_com_sentido_加,枷,ok,形声,False,木,扌,False,加,木,False,木,扌,False,,,
+llada-moe-7b-a1b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llada-moe-7b-a1b,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,木,False,,,,贝,欠,False
+llada2.0-mini,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,日,False,氵,氵,True,,,
+llada2.0-mini,mesmo_fonetico_青,晴,ok,形声,False,日,日,True,青,日,False,日,日,True,,,
+llada2.0-mini,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,口,False,讠,扌,False,,,
+llada2.0-mini,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,隹,False,虫,虫,True,,,
+llada2.0-mini,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,日,False,氵,氵,True,工,日,False
+llada2.0-mini,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,寸,False,氵,氵,True,可,良,False
+llada2.0-mini,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+llada2.0-mini,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,寸,False
+llada2.0-mini,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,隹,False,扌,扌,True,莫,莫,True
+llada2.0-mini,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,由,False,木,木,True,莫,由,False
+llada2.0-mini,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,日,False,"TMB/<旦,大,巾>",土,False,艹,日,False,,,
+llada2.0-mini,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+llada2.0-mini,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llada2.0-mini,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,各,False,,,,贝,大,False
+inkling-2-mini,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,月,False,氵,氵,True,,,
+inkling-2-mini,mesmo_fonetico_青,晴,ok,形声,False,日,目,False,青,青,True,日,目,False,,,
+inkling-2-mini,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,青,True,讠,讠,True,,,
+inkling-2-mini,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,青,True,虫,虫,True,,,
+inkling-2-mini,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,工,True,氵,氵,True,工,工,True
+inkling-2-mini,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,曷,False,氵,氵,True,可,曷,False
+inkling-2-mini,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,尧,False,氵,氵,True,先,尧,False
+inkling-2-mini,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,巟,True,氵,氵,True,巟,巟,True
+inkling-2-mini,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+inkling-2-mini,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,莫,True,木,木,True,莫,莫,True
+inkling-2-mini,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",力,False,艹,艹,True,,,
+inkling-2-mini,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+inkling-2-mini,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+inkling-2-mini,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,贝,True,,,,贝,贝,True
+gemma-4-31b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+gemma-4-31b,mesmo_fonetico_青,晴,ok,形声,False,日,日,True,青,青,True,日,目,False,,,
+gemma-4-31b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+gemma-4-31b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,廷,False,虫,虫,True,,,
+gemma-4-31b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,日,False,氵,氵,True,工,工,True
+gemma-4-31b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,寸,False
+gemma-4-31b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+gemma-4-31b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,巟,True,氵,氵,True,巟,巟,True
+gemma-4-31b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+gemma-4-31b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,莫,True,木,木,True,莫,莫,True
+gemma-4-31b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,莫,False,"TMB/<旦,大,巾>",莫,False,艹,莫,False,,,
+gemma-4-31b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,加,True,木,木,True,,,
+gemma-4-31b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+gemma-4-31b,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,贝,True,,,,贝,贝,True
+qwen4-35b-a3b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+qwen4-35b-a3b,mesmo_fonetico_青,晴,ok,形声,False,日,目,False,青,木,False,日,目,False,,,
+qwen4-35b-a3b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+qwen4-35b-a3b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,廷,False,虫,虫,True,,,
+qwen4-35b-a3b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,土,False,氵,氵,True,工,亢,False
+qwen4-35b-a3b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,寸,False,氵,氵,True,可,曷,False
+qwen4-35b-a3b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,佥,False
+qwen4-35b-a3b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,巟,True
+qwen4-35b-a3b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+qwen4-35b-a3b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,隹,False,木,木,True,莫,莫,True
+qwen4-35b-a3b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,禾,False,"TMB/<旦,大,巾>",木,False,艹,禾,False,,,
+qwen4-35b-a3b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+qwen4-35b-a3b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+qwen4-35b-a3b,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,贝,True,,,,贝,贝,True
+gemma-4-26b-a4b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+gemma-4-26b-a4b,mesmo_fonetico_青,晴,ok,形声,False,日,目,False,青,青,True,日,目,False,,,
+gemma-4-26b-a4b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+gemma-4-26b-a4b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,羽,False,虫,虫,True,,,
+gemma-4-26b-a4b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+gemma-4-26b-a4b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+gemma-4-26b-a4b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+gemma-4-26b-a4b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,巟,True
+gemma-4-26b-a4b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+gemma-4-26b-a4b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,莫,True,木,木,True,莫,莫,True
+gemma-4-26b-a4b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",莫,False,艹,艹,True,,,
+gemma-4-26b-a4b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,尞,False,木,木,True,,,
+gemma-4-26b-a4b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+gemma-4-26b-a4b,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,贝,True,,,,贝,贝,True
+qwen3.8-27b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,木,False,氵,氵,True,,,
+qwen3.8-27b,mesmo_fonetico_青,晴,ok,形声,False,日,日,True,青,月,False,日,日,True,,,
+qwen3.8-27b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+qwen3.8-27b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,羽,False,虫,虫,True,,,
+qwen3.8-27b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,十,False
+qwen3.8-27b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,每,False
+qwen3.8-27b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+qwen3.8-27b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,日,False
+qwen3.8-27b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,马,False,扌,扌,True,莫,马,False
+qwen3.8-27b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,力,False,木,木,True,莫,力,False
+qwen3.8-27b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",寸,False,艹,艹,True,,,
+qwen3.8-27b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+qwen3.8-27b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+qwen3.8-27b,fonetico_com_sentido_加,贺,ok,outros,False,加,钅,False,贝,寸,False,,,,贝,页,False
+mistral-7b-instruct-v0.3,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,寸,False,氵,氵,True,,,
+mistral-7b-instruct-v0.3,mesmo_fonetico_青,晴,mais de um token,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,口,False,讠,扌,False,,,
+mistral-7b-instruct-v0.3,mesmo_fonetico_青,蜻,mais de um token,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,口,False,氵,氵,True,工,口,False
+mistral-7b-instruct-v0.3,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+mistral-7b-instruct-v0.3,mesmo_semantico_氵,洗,mais de um token,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,隹,False,氵,氵,True,巟,口,False
+mistral-7b-instruct-v0.3,fonetico_com_sentido_莫,摸,mais de um token,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,fonetico_com_sentido_莫,模,ok,形声,True,木,扌,False,莫,寸,False,木,扌,False,莫,寸,False
+mistral-7b-instruct-v0.3,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",口,False,艹,木,False,,,
+mistral-7b-instruct-v0.3,fonetico_com_sentido_加,枷,mais de um token,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+mistral-7b-instruct-v0.3,fonetico_com_sentido_加,贺,mais de um token,,,,,,,,,,,,,,
+llama-3-8b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+llama-3-8b,mesmo_fonetico_青,晴,ok,形声,False,日,木,False,青,口,False,日,木,False,,,
+llama-3-8b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+llama-3-8b,mesmo_fonetico_青,蜻,mais de um token,,,,,,,,,,,,,,
+llama-3-8b,mesmo_semantico_氵,江,ok,outros,False,氵,木,False,工,口,False,氵,木,False,工,口,False
+llama-3-8b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,寸,False,氵,氵,True,可,寸,False
+llama-3-8b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+llama-3-8b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,寸,False
+llama-3-8b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,木,False,扌,扌,True,莫,木,False
+llama-3-8b,fonetico_com_sentido_莫,模,ok,形声,True,木,氵,False,莫,木,False,木,氵,False,莫,木,False
+llama-3-8b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,扌,False,"TMB/<旦,大,巾>",寸,False,艹,扌,False,,,
+llama-3-8b,fonetico_com_sentido_加,枷,mais de um token,,,,,,,,,,,,,,
+llama-3-8b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llama-3-8b,fonetico_com_sentido_加,贺,mais de um token,,,,,,,,,,,,,,
+gemma-4-e4b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+gemma-4-e4b,mesmo_fonetico_青,晴,ok,形声,False,日,目,False,青,青,True,日,目,False,,,
+gemma-4-e4b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,口,False,讠,讠,True,,,
+gemma-4-e4b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,京,False,虫,虫,True,,,
+gemma-4-e4b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,良,False
+gemma-4-e4b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+gemma-4-e4b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+gemma-4-e4b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,巟,True
+gemma-4-e4b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+gemma-4-e4b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,莫,True,木,木,True,莫,莫,True
+gemma-4-e4b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",日,False,艹,艹,True,,,
+gemma-4-e4b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,尞,False,木,木,True,,,
+gemma-4-e4b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+gemma-4-e4b,fonetico_com_sentido_加,贺,ok,outros,False,加,亻,False,贝,贝,True,,,,贝,大,False
+gemma-4-e2b-it,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+gemma-4-e2b-it,mesmo_fonetico_青,晴,ok,形声,False,日,木,False,青,木,False,日,木,False,,,
+gemma-4-e2b-it,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,寸,False,讠,讠,True,,,
+gemma-4-e2b-it,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,羽,False,虫,虫,True,,,
+gemma-4-e2b-it,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,寸,False,氵,氵,True,工,寸,False
+gemma-4-e2b-it,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,每,False,氵,氵,True,可,木,False
+gemma-4-e2b-it,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+gemma-4-e2b-it,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,皮,False,氵,氵,True,巟,口,False
+gemma-4-e2b-it,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,莫,True,扌,扌,True,莫,莫,True
+gemma-4-e2b-it,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,隹,False,木,亻,False,莫,隹,False
+gemma-4-e2b-it,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",白,False,艹,艹,True,,,
+gemma-4-e2b-it,fonetico_com_sentido_加,枷,ok,形声,False,木,钅,False,加,尞,False,木,钅,False,,,
+gemma-4-e2b-it,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+gemma-4-e2b-it,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,大,False,,,,贝,大,False
+minerU2.5-1.2b,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,月,False,氵,氵,True,,,
+minerU2.5-1.2b,mesmo_fonetico_青,晴,ok,形声,False,日,目,False,青,青,True,日,日,True,,,
+minerU2.5-1.2b,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,寸,False,讠,讠,True,,,
+minerU2.5-1.2b,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,隹,False,虫,虫,True,,,
+minerU2.5-1.2b,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+minerU2.5-1.2b,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+minerU2.5-1.2b,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+minerU2.5-1.2b,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,口,False
+minerU2.5-1.2b,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,隹,False,扌,扌,True,莫,莫,True
+minerU2.5-1.2b,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,寸,False,木,木,True,莫,莫,True
+minerU2.5-1.2b,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,艹,True,"TMB/<旦,大,巾>",木,False,艹,艹,True,,,
+minerU2.5-1.2b,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+minerU2.5-1.2b,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+minerU2.5-1.2b,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,木,False,,,,贝,贝,True
+llama-3.2-1b-instruct,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+llama-3.2-1b-instruct,mesmo_fonetico_青,晴,ok,形声,False,日,木,False,青,心,False,日,木,False,,,
+llama-3.2-1b-instruct,mesmo_fonetico_青,请,ok,形声,False,讠,亻,False,青,口,False,讠,亻,False,,,
+llama-3.2-1b-instruct,mesmo_fonetico_青,蜻,mais de um token,,,,,,,,,,,,,,
+llama-3.2-1b-instruct,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,口,False,氵,氵,True,工,口,False
+llama-3.2-1b-instruct,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+llama-3.2-1b-instruct,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,口,False,氵,氵,True,先,口,False
+llama-3.2-1b-instruct,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,口,False
+llama-3.2-1b-instruct,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,木,False,扌,扌,True,莫,木,False
+llama-3.2-1b-instruct,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,寸,False,木,木,True,莫,寸,False
+llama-3.2-1b-instruct,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,⺮,False,"TMB/<旦,大,巾>",口,False,艹,⺮,False,,,
+llama-3.2-1b-instruct,fonetico_com_sentido_加,枷,mais de um token,,,,,,,,,,,,,,
+llama-3.2-1b-instruct,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+llama-3.2-1b-instruct,fonetico_com_sentido_加,贺,mais de um token,,,,,,,,,,,,,,
+embeddinggemma,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+embeddinggemma,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,木,False,日,氵,False,,,
+embeddinggemma,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,寸,False,讠,讠,True,,,
+embeddinggemma,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,木,False,虫,虫,True,,,
+embeddinggemma,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+embeddinggemma,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,木,False,氵,氵,True,可,木,False
+embeddinggemma,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+embeddinggemma,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,木,False,氵,氵,True,巟,木,False
+embeddinggemma,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,寸,False,扌,扌,True,莫,隹,False
+embeddinggemma,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,隹,False,木,木,True,莫,隹,False
+embeddinggemma,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",口,False,艹,木,False,,,
+embeddinggemma,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,口,False,木,木,True,,,
+embeddinggemma,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+embeddinggemma,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,木,False,,,,贝,木,False
+bert-base-chinese,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+bert-base-chinese,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,木,False,日,氵,False,,,
+bert-base-chinese,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,寸,False,讠,扌,False,,,
+bert-base-chinese,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,隹,False,虫,虫,True,,,
+bert-base-chinese,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+bert-base-chinese,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,寸,False,氵,氵,True,可,寸,False
+bert-base-chinese,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+bert-base-chinese,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,口,False,氵,氵,True,巟,口,False
+bert-base-chinese,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,寸,False,扌,扌,True,莫,寸,False
+bert-base-chinese,fonetico_com_sentido_莫,模,ok,形声,True,木,亻,False,莫,口,False,木,亻,False,莫,隹,False
+bert-base-chinese,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,忄,False,"TMB/<旦,大,巾>",木,False,艹,忄,False,,,
+bert-base-chinese,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,尞,False,木,木,True,,,
+bert-base-chinese,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+bert-base-chinese,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,寸,False,,,,贝,寸,False
+bert-base-multilingual-cased,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+bert-base-multilingual-cased,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,日,False,日,氵,False,,,
+bert-base-multilingual-cased,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,寸,False,讠,讠,True,,,
+bert-base-multilingual-cased,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,圭,False,虫,虫,True,,,
+bert-base-multilingual-cased,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,口,False,氵,氵,True,工,口,False
+bert-base-multilingual-cased,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,口,False,氵,氵,True,可,口,False
+bert-base-multilingual-cased,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+bert-base-multilingual-cased,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,寸,False
+bert-base-multilingual-cased,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,木,False,扌,扌,True,莫,心,False
+bert-base-multilingual-cased,fonetico_com_sentido_莫,模,ok,形声,True,木,扌,False,莫,口,False,木,扌,False,莫,口,False
+bert-base-multilingual-cased,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",口,False,艹,木,False,,,
+bert-base-multilingual-cased,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,心,False,木,木,True,,,
+bert-base-multilingual-cased,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+bert-base-multilingual-cased,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,寸,False,,,,贝,寸,False
+labse,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+labse,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,木,False,日,氵,False,,,
+labse,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,寸,False,讠,扌,False,,,
+labse,mesmo_fonetico_青,蜻,ok,形声,False,虫,虫,True,青,隹,False,虫,虫,True,,,
+labse,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+labse,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,木,False,氵,氵,True,可,木,False
+labse,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+labse,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,木,False,氵,氵,True,巟,木,False
+labse,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,寸,False,扌,扌,True,莫,寸,False
+labse,fonetico_com_sentido_莫,模,ok,形声,True,木,木,True,莫,木,False,木,木,True,莫,木,False
+labse,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,氵,False,"TMB/<旦,大,巾>",木,False,艹,氵,False,,,
+labse,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,月,False,木,木,True,,,
+labse,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+labse,fonetico_com_sentido_加,贺,ok,outros,False,加,口,False,贝,寸,False,,,,贝,寸,False
+multilingual-e5-small,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+multilingual-e5-small,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,木,False,日,氵,False,,,
+multilingual-e5-small,mesmo_fonetico_青,请,ok,形声,False,讠,扌,False,青,口,False,讠,口,False,,,
+multilingual-e5-small,mesmo_fonetico_青,蜻,ok,形声,False,虫,艹,False,青,木,False,虫,艹,False,,,
+multilingual-e5-small,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+multilingual-e5-small,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,木,False,氵,氵,True,可,木,False
+multilingual-e5-small,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,寸,False,氵,氵,True,先,木,False
+multilingual-e5-small,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,木,False,氵,氵,True,巟,木,False
+multilingual-e5-small,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,木,False,扌,扌,True,莫,木,False
+multilingual-e5-small,fonetico_com_sentido_莫,模,ok,形声,True,木,亻,False,莫,隹,False,木,木,True,莫,隹,False
+multilingual-e5-small,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",寸,False,艹,木,False,,,
+multilingual-e5-small,fonetico_com_sentido_加,枷,ok,形声,False,木,木,True,加,木,False,木,木,True,,,
+multilingual-e5-small,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+multilingual-e5-small,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,木,False,,,,贝,木,False
+multilingual-minilm-l12,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,寸,False,氵,氵,True,,,
+multilingual-minilm-l12,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,木,False,日,氵,False,,,
+multilingual-minilm-l12,mesmo_fonetico_青,请,ok,形声,False,讠,口,False,青,口,False,讠,口,False,,,
+multilingual-minilm-l12,mesmo_fonetico_青,蜻,ok,形声,False,虫,艹,False,青,木,False,虫,虫,True,,,
+multilingual-minilm-l12,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,木,False,氵,氵,True,工,木,False
+multilingual-minilm-l12,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,木,False,氵,氵,True,可,木,False
+multilingual-minilm-l12,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+multilingual-minilm-l12,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,寸,False
+multilingual-minilm-l12,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,口,False,扌,扌,True,莫,口,False
+multilingual-minilm-l12,fonetico_com_sentido_莫,模,ok,形声,True,木,扌,False,莫,隹,False,木,扌,False,莫,隹,False
+multilingual-minilm-l12,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,氵,False,"TMB/<旦,大,巾>",木,False,艹,氵,False,,,
+multilingual-minilm-l12,fonetico_com_sentido_加,枷,ok,形声,False,木,扌,False,加,木,False,木,扌,False,,,
+multilingual-minilm-l12,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+multilingual-minilm-l12,fonetico_com_sentido_加,贺,ok,outros,False,加,讠,False,贝,木,False,,,,贝,木,False
+deberta-v3-base,mesmo_fonetico_青,清,ok,形声,False,氵,氵,True,青,口,False,氵,氵,True,,,
+deberta-v3-base,mesmo_fonetico_青,晴,ok,形声,False,日,氵,False,青,口,False,日,氵,False,,,
+deberta-v3-base,mesmo_fonetico_青,请,ok,形声,False,讠,讠,True,青,寸,False,讠,讠,True,,,
+deberta-v3-base,mesmo_fonetico_青,蜻,mais de um token,,,,,,,,,,,,,,
+deberta-v3-base,mesmo_semantico_氵,江,ok,outros,False,氵,氵,True,工,口,False,氵,氵,True,工,口,False
+deberta-v3-base,mesmo_semantico_氵,河,ok,形声,False,氵,氵,True,可,木,False,氵,氵,True,可,木,False
+deberta-v3-base,mesmo_semantico_氵,洗,ok,形声,False,氵,氵,True,先,木,False,氵,氵,True,先,木,False
+deberta-v3-base,mesmo_semantico_氵,流,ok,outros,False,氵,氵,True,巟,寸,False,氵,氵,True,巟,寸,False
+deberta-v3-base,fonetico_com_sentido_莫,摸,ok,形声,False,扌,扌,True,莫,隹,False,扌,扌,True,莫,隹,False
+deberta-v3-base,fonetico_com_sentido_莫,模,ok,形声,True,木,扌,False,莫,口,False,木,扌,False,莫,口,False
+deberta-v3-base,fonetico_com_sentido_莫,幕,ok,indefinido,False,艹,木,False,"TMB/<旦,大,巾>",口,False,艹,木,False,,,
+deberta-v3-base,fonetico_com_sentido_加,枷,mais de um token,,,,,,,,,,,,,,
+deberta-v3-base,fonetico_com_sentido_加,痂,fora da planilha,,,,,,,,,,,,,,
+deberta-v3-base,fonetico_com_sentido_加,贺,ok,outros,False,加,艹,False,贝,木,False,,,,贝,木,False

@@ -1,0 +1,70 @@
+{
+  "palavras_2mais_com_operador": 2150,
+  "classes_fino": 16,
+  "classes_familia": 9,
+  "distribuicao_familia": {
+    "MH": 782,
+    "CO": 779,
+    "SUF": 227,
+    "VO": 149,
+    "RC": 112,
+    "DC": 59,
+    "RED": 26,
+    "PRE": 14,
+    "OUTROS": 2
+  },
+  "palavra": {
+    "n": 2126,
+    "fino": {
+      "acuracia": 0.533,
+      "f1_macro": 0.266,
+      "majoritaria": 0.317,
+      "knn10": 0.555
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.317,
+      "f1_macro": 0.03,
+      "majoritaria": 0.317,
+      "knn10": 0.245
+    },
+    "familia": {
+      "acuracia": 0.666,
+      "f1_macro": 0.394,
+      "majoritaria": 0.366,
+      "knn10": 0.666
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.362,
+      "f1_macro": 0.098,
+      "majoritaria": 0.366,
+      "knn10": 0.35
+    }
+  },
+  "partes": {
+    "n": 2028,
+    "fino": {
+      "acuracia": 0.518,
+      "f1_macro": 0.268,
+      "majoritaria": 0.332,
+      "knn10": 0.504
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.332,
+      "f1_macro": 0.031,
+      "majoritaria": 0.332,
+      "knn10": 0.264
+    },
+    "familia": {
+      "acuracia": 0.646,
+      "f1_macro": 0.401,
+      "majoritaria": 0.382,
+      "knn10": 0.622
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.369,
+      "f1_macro": 0.089,
+      "majoritaria": 0.382,
+      "knn10": 0.346
+    }
+  }
+}

@@ -1,0 +1,145 @@
+=== llada_cod_tok_s0: 32852 exemplos de treino, 1476 itens de avaliação
+A new version of the following files was downloaded from https://huggingface.co/GSAI-ML/LLaDA-8B-Instruct:
+- configuration_llada.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+`torch_dtype` is deprecated! Use `dtype` instead!
+A new version of the following files was downloaded from https://huggingface.co/GSAI-ML/LLaDA-8B-Instruct:
+- modeling_llada.py
+. Make sure to double-check they do not contain any added malicious code. To avoid downloading new versions of the code file, you can pin a revision.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797020613.656463    2631 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797020613.724071    2631 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797020617.067225    2631 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797020617.067825    2631 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+Fetching 6 files:   0%|          | 0/6 [00:00<?, ?it/s]
+Fetching 6 files:  17%|█▋        | 1/6 [00:37<03:08, 37.77s/it]
+Fetching 6 files:  33%|███▎      | 2/6 [00:39<01:05, 16.46s/it]
+Fetching 6 files:  50%|█████     | 3/6 [00:45<00:35, 11.99s/it]
+Fetching 6 files:  83%|████████▎ | 5/6 [00:46<00:05,  5.37s/it]
+Fetching 6 files: 100%|██████████| 6/6 [00:46<00:00,  7.76s/it]
+
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading checkpoint shards:  17%|█▋        | 1/6 [00:00<00:03,  1.66it/s]
+Loading checkpoint shards:  33%|███▎      | 2/6 [00:01<00:02,  1.37it/s]
+Loading checkpoint shards:  50%|█████     | 3/6 [00:02<00:02,  1.27it/s]
+Loading checkpoint shards:  67%|██████▋   | 4/6 [00:03<00:01,  1.24it/s]
+Loading checkpoint shards:  83%|████████▎ | 5/6 [00:03<00:00,  1.23it/s]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.36it/s]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:04<00:00,  1.33it/s]
+  GSAI-ML/LLaDA-8B-Instruct | torch.bfloat16 | auto | mapa: ['0'] | máscara 126336 | eos 126081
+  668 tokens novos inicializados pela parte (0 pelo texto do código)
+  32852 exemplos em 4 épocas, 2054 passos, torch.bfloat16
+  2.0 s por passo: previsão de 1.1 h até o fim do treino
+  {"step": 25, "epoca": 1, "loss": 0.7800287383794785, "min": 0.9}
+  {"step": 50, "epoca": 1, "loss": 0.49876351973041894, "min": 1.7}
+  {"step": 75, "epoca": 1, "loss": 0.3687875901721418, "min": 2.5}
+  {"step": 100, "epoca": 1, "loss": 0.3376739971339703, "min": 3.4}
+  {"step": 125, "epoca": 1, "loss": 0.28453826437704266, "min": 4.3}
+  {"step": 150, "epoca": 1, "loss": 0.3276404567807913, "min": 5.1}
+  {"step": 175, "epoca": 1, "loss": 0.326220218911767, "min": 6.0}
+  {"step": 200, "epoca": 1, "loss": 0.29700479010120034, "min": 6.9}
+  {"step": 225, "epoca": 1, "loss": 0.2947023734124377, "min": 7.8}
+  {"step": 250, "epoca": 1, "loss": 0.28059796741232274, "min": 8.6}
+  {"step": 275, "epoca": 1, "loss": 0.3200623608194292, "min": 9.4}
+  {"step": 300, "epoca": 1, "loss": 0.2683241863366493, "min": 10.3}
+  {"step": 325, "epoca": 1, "loss": 0.2733923608995974, "min": 11.3}
+  {"step": 350, "epoca": 1, "loss": 0.2919244998693466, "min": 12.2}
+  {"step": 375, "epoca": 1, "loss": 0.25242998468267613, "min": 13.0}
+  {"step": 400, "epoca": 1, "loss": 0.2950368943810463, "min": 14.0}
+  {"step": 425, "epoca": 1, "loss": 0.24420079282310325, "min": 14.9}
+  {"step": 450, "epoca": 1, "loss": 0.25593256779015067, "min": 15.7}
+  {"step": 475, "epoca": 1, "loss": 0.21574034983292223, "min": 16.6}
+  {"step": 500, "epoca": 1, "loss": 0.24769468920014334, "min": 17.4}
+  {"step": 525, "epoca": 2, "loss": 0.24519450180698185, "min": 18.3}
+  {"step": 550, "epoca": 2, "loss": 0.2834180024964735, "min": 19.3}
+  {"step": 575, "epoca": 2, "loss": 0.23407331661495845, "min": 20.1}
+  {"step": 600, "epoca": 2, "loss": 0.2863099070638418, "min": 20.9}
+  {"step": 625, "epoca": 2, "loss": 0.220428569749929, "min": 21.9}
+  {"step": 650, "epoca": 2, "loss": 0.2741049032099545, "min": 22.7}
+  {"step": 675, "epoca": 2, "loss": 0.2568997231335379, "min": 23.7}
+  {"step": 700, "epoca": 2, "loss": 0.2936371925845742, "min": 24.5}
+  {"step": 725, "epoca": 2, "loss": 0.19560213833174203, "min": 25.4}
+  {"step": 750, "epoca": 2, "loss": 0.25205618653752027, "min": 26.2}
+  {"step": 775, "epoca": 2, "loss": 0.23758011808153243, "min": 27.1}
+  {"step": 800, "epoca": 2, "loss": 0.2516887361618865, "min": 27.9}
+  {"step": 825, "epoca": 2, "loss": 0.238679555230774, "min": 28.8}
+  {"step": 850, "epoca": 2, "loss": 0.19219038655457552, "min": 29.6}
+  {"step": 875, "epoca": 2, "loss": 0.2753732870388558, "min": 30.5}
+  {"step": 900, "epoca": 2, "loss": 0.2032038200146053, "min": 31.3}
+  {"step": 925, "epoca": 2, "loss": 0.24719834187300876, "min": 32.3}
+  {"step": 950, "epoca": 2, "loss": 0.24102751563536004, "min": 33.2}
+[W1211 20:58:20.719442471 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 306184192 bytes (free: 162660352, total: 23659151360).
+  {"step": 975, "epoca": 2, "loss": 0.24926490387122613, "min": 34.0}
+  {"step": 1000, "epoca": 2, "loss": 0.2413146134838462, "min": 34.8}
+  {"step": 1025, "epoca": 2, "loss": 0.2053155425575096, "min": 35.8}
+  {"step": 1050, "epoca": 3, "loss": 0.25431345152319407, "min": 36.7}
+  {"step": 1075, "epoca": 3, "loss": 0.23249740631319582, "min": 37.6}
+  {"step": 1100, "epoca": 3, "loss": 0.25645042016752995, "min": 38.5}
+  {"step": 1125, "epoca": 3, "loss": 0.18457079547224567, "min": 39.4}
+  {"step": 1150, "epoca": 3, "loss": 0.2900209170168819, "min": 40.3}
+  {"step": 1175, "epoca": 3, "loss": 0.17984270279994236, "min": 41.1}
+  {"step": 1200, "epoca": 3, "loss": 0.17396436164490298, "min": 42.0}
+  {"step": 1225, "epoca": 3, "loss": 0.16584585017204517, "min": 42.9}
+  {"step": 1250, "epoca": 3, "loss": 0.22913630190014372, "min": 43.8}
+  {"step": 1275, "epoca": 3, "loss": 0.21214897599002142, "min": 44.6}
+  {"step": 1300, "epoca": 3, "loss": 0.19542744040489196, "min": 45.5}
+  {"step": 1325, "epoca": 3, "loss": 0.18071324252116028, "min": 46.4}
+  {"step": 1350, "epoca": 3, "loss": 0.1916431577829644, "min": 47.2}
+  {"step": 1375, "epoca": 3, "loss": 0.18372741719096666, "min": 48.1}
+  {"step": 1400, "epoca": 3, "loss": 0.19835410661995412, "min": 49.0}
+  {"step": 1425, "epoca": 3, "loss": 0.24959334598468558, "min": 49.9}
+  {"step": 1450, "epoca": 3, "loss": 0.19570755550637842, "min": 50.8}
+  {"step": 1475, "epoca": 3, "loss": 0.14903769931173882, "min": 51.6}
+  {"step": 1500, "epoca": 3, "loss": 0.15889203806218574, "min": 52.5}
+  {"step": 1525, "epoca": 3, "loss": 0.24432756113354118, "min": 53.4}
+  {"step": 1550, "epoca": 4, "loss": 0.19152796990267829, "min": 54.2}
+  {"step": 1575, "epoca": 4, "loss": 0.15045173531398176, "min": 55.2}
+  {"step": 1600, "epoca": 4, "loss": 0.2200275753056485, "min": 56.1}
+  {"step": 1625, "epoca": 4, "loss": 0.16970361150284588, "min": 57.0}
+  {"step": 1650, "epoca": 4, "loss": 0.18031797638461286, "min": 57.8}
+  {"step": 1675, "epoca": 4, "loss": 0.19805573721489053, "min": 58.8}
+  {"step": 1700, "epoca": 4, "loss": 0.17007494982564822, "min": 59.6}
+  {"step": 1725, "epoca": 4, "loss": 0.21727974698809704, "min": 60.5}
+  {"step": 1750, "epoca": 4, "loss": 0.1554129117919365, "min": 61.4}
+  {"step": 1775, "epoca": 4, "loss": 0.19193007170208148, "min": 62.2}
+  {"step": 1800, "epoca": 4, "loss": 0.1609210852481192, "min": 63.1}
+  {"step": 1825, "epoca": 4, "loss": 0.17385286353208357, "min": 63.9}
+  {"step": 1850, "epoca": 4, "loss": 0.17204167547330143, "min": 64.8}
+  {"step": 1875, "epoca": 4, "loss": 0.16770053975400515, "min": 65.7}
+  {"step": 1900, "epoca": 4, "loss": 0.17952471438173234, "min": 66.5}
+  {"step": 1925, "epoca": 4, "loss": 0.1633859722570196, "min": 67.4}
+  {"step": 1950, "epoca": 4, "loss": 0.18922063534027983, "min": 68.3}
+  {"step": 1975, "epoca": 4, "loss": 0.18488791088144352, "min": 69.2}
+  {"step": 2000, "epoca": 4, "loss": 0.1504670469776829, "min": 70.0}
+  {"step": 2025, "epoca": 4, "loss": 0.15672083282031962, "min": 71.0}
+  {"step": 2050, "epoca": 4, "loss": 0.1966696953344035, "min": 71.8}
+  {"step": 2054, "epoca": 4, "loss": 0.2301641465164721, "min": 72.0}
+  avaliação: 1/1476 (0.1 min)
+  avaliação: 2/1476 (0.2 min)
+  avaliação: 3/1476 (0.4 min)
+  avaliação: 6/1476 (0.5 min)
+  avaliação: 9/1476 (0.7 min)
+  avaliação: 10/1476 (0.8 min)
+  avaliação: 130/1476 (2.8 min)
+  avaliação: 132/1476 (2.9 min)
+  avaliação: 134/1476 (3.0 min)
+  avaliação: 135/1476 (3.1 min)
+  avaliação: 573/1476 (23.3 min)
+  avaliação: 895/1476 (38.1 min)
+  avaliação: 988/1476 (39.8 min)
+  avaliação: 1004/1476 (40.5 min)
+  avaliação: 1011/1476 (40.6 min)
+  avaliação: 1013/1476 (40.8 min)
+  avaliação: 1451/1476 (84.0 min)
+  avaliação: 1475/1476 (86.4 min)
+  avaliação: 1476/1476 (86.5 min)
+  dicionario/dic_cp: exato 98.3%
+  reservado/expr: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 2.9%, valida 26.9%, op 37.5%, c0 31.1%, c1 3.5%
+  reservado/expr_fora: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 3.5%, valida 23.7%, op 35.6%, c0 27.6%, c1 4.2%
+  reservado/op: maj_op 64.0%, op 70.0%, so_operador 100.0%
+  reservado/passo: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 1.9%, valida 80.8%, op 62.5%, c0 46.2%, c1 7.4%, partes_ok 2.2%, formato_passo 100.0%
+  treino/expr: maj_op 58.7%, maj_c0 6.0%, maj_c1 0.0%, exato 18.0%, valida 44.0%, op 46.7%, c0 42.7%, c1 23.3%
+  treino/passo: maj_op 58.7%, maj_c0 6.0%, maj_c1 0.0%, exato 16.0%, valida 88.7%, op 63.3%, c0 59.3%, c1 27.3%, partes_ok 14.0%, formato_passo 100.0%

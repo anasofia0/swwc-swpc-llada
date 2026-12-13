@@ -1,0 +1,656 @@
+{
+  "compostos": 3212,
+  "nao_lidos": 0,
+  "um_token": 3108,
+  "treino": 2802,
+  "reservados_1tok": 306,
+  "reservados_total": 312,
+  "som": {
+    "rel_c0": {
+      "n": 2898,
+      "silaba": 6.5,
+      "silaba_ou_final": 16.0,
+      "alguma": 22.8
+    },
+    "rel_c1": {
+      "n": 2719,
+      "silaba": 44.1,
+      "silaba_ou_final": 56.8,
+      "alguma": 62.5
+    },
+    "rel_sem": {
+      "n": 2943,
+      "silaba": 3.6,
+      "silaba_ou_final": 12.5,
+      "alguma": 19.0
+    },
+    "rel_fon": {
+      "n": 2674,
+      "silaba": 47.9,
+      "silaba_ou_final": 61.4,
+      "alguma": 67.4
+    },
+    "tipos": {
+      "形声": 1643,
+      "outros": 873,
+      "indefinido": 538,
+      "parcial": 158
+    },
+    "marcador": {
+      "‡": 272,
+      "/": 2940
+    }
+  },
+  "reservados_avaliados": 278,
+  "embedding": {
+    "op": {
+      "n_test": 278,
+      "classes_train": 15,
+      "ceiling_label_seen": 1.0,
+      "probe": 0.6330935251798561,
+      "majority": 0.6330935251798561,
+      "knn10": 0.6294964028776978,
+      "alpha": 10000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 55,
+          "probe": 0.509090909090909
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.5205479452054794
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.6
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.7481481481481481
+        }
+      }
+    },
+    "c0": {
+      "n_test": 261,
+      "classes_train": 295,
+      "ceiling_label_seen": 0.9386973180076629,
+      "probe": 0.2567049808429119,
+      "majority": 0.06130268199233716,
+      "knn10": 0.24521072796934865,
+      "alpha": 3162.2776601683795,
+      "por_tipo": {
+        "indefinido": {
+          "n": 51,
+          "probe": 0.19607843137254902
+        },
+        "outros": {
+          "n": 66,
+          "probe": 0.13636363636363635
+        },
+        "parcial": {
+          "n": 14,
+          "probe": 0.2857142857142857
+        },
+        "形声": {
+          "n": 130,
+          "probe": 0.3384615384615385
+        }
+      }
+    },
+    "c1": {
+      "n_test": 189,
+      "classes_train": 499,
+      "ceiling_label_seen": 0.9312169312169312,
+      "probe": 0.021164021164021163,
+      "majority": 0.005291005291005291,
+      "knn10": 0.026455026455026454,
+      "alpha": 31622.776601683792,
+      "por_tipo": {
+        "indefinido": {
+          "n": 12,
+          "probe": 0.0
+        },
+        "outros": {
+          "n": 68,
+          "probe": 0.04411764705882353
+        },
+        "parcial": {
+          "n": 9,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 100,
+          "probe": 0.01
+        }
+      }
+    },
+    "sem": {
+      "n_test": 261,
+      "classes_train": 242,
+      "ceiling_label_seen": 0.9540229885057471,
+      "probe": 0.26436781609195403,
+      "majority": 0.06130268199233716,
+      "knn10": 0.24904214559386972,
+      "alpha": 3162.2776601683795,
+      "por_tipo": {
+        "indefinido": {
+          "n": 43,
+          "probe": 0.20930232558139536
+        },
+        "outros": {
+          "n": 68,
+          "probe": 0.16176470588235295
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.3333333333333333
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.32592592592592595
+        }
+      }
+    },
+    "fon": {
+      "n_test": 169,
+      "classes_train": 490,
+      "ceiling_label_seen": 0.9349112426035503,
+      "probe": 0.011834319526627219,
+      "majority": 0.01775147928994083,
+      "knn10": 0.011834319526627219,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "outros": {
+          "n": 66,
+          "probe": 0.015151515151515152
+        },
+        "parcial": {
+          "n": 8,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 95,
+          "probe": 0.010526315789473684
+        }
+      }
+    },
+    "sem_n": {
+      "n_test": 267,
+      "classes_train": 295,
+      "ceiling_label_seen": 0.947565543071161,
+      "probe": 0.24344569288389514,
+      "majority": 0.0599250936329588,
+      "knn10": 0.24719101123595505,
+      "alpha": 10000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 44,
+          "probe": 0.25
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.1232876712328767
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.26666666666666666
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.3037037037037037
+        }
+      }
+    },
+    "fon_n": {
+      "n_test": 267,
+      "classes_train": 1050,
+      "ceiling_label_seen": 0.7940074906367042,
+      "probe": 0.003745318352059925,
+      "majority": 0.011235955056179775,
+      "knn10": 0.00749063670411985,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 44,
+          "probe": 0.0
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.0
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.007407407407407408
+        }
+      }
+    },
+    "leaves": {
+      "n_test": 278,
+      "probe": 0.16420863309352515,
+      "majority": 0.08447242206235012
+    }
+  },
+  "aleatorio": {
+    "op": {
+      "n_test": 278,
+      "classes_train": 15,
+      "ceiling_label_seen": 1.0,
+      "probe": 0.6330935251798561,
+      "majority": 0.6330935251798561,
+      "knn10": 0.6007194244604317,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 55,
+          "probe": 0.509090909090909
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.5205479452054794
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.6
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.7481481481481481
+        }
+      }
+    },
+    "c0": {
+      "n_test": 261,
+      "classes_train": 295,
+      "ceiling_label_seen": 0.9386973180076629,
+      "probe": 0.06896551724137931,
+      "majority": 0.06130268199233716,
+      "knn10": 0.05363984674329502,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 51,
+          "probe": 0.058823529411764705
+        },
+        "outros": {
+          "n": 66,
+          "probe": 0.045454545454545456
+        },
+        "parcial": {
+          "n": 14,
+          "probe": 0.14285714285714285
+        },
+        "形声": {
+          "n": 130,
+          "probe": 0.07692307692307693
+        }
+      }
+    },
+    "c1": {
+      "n_test": 189,
+      "classes_train": 499,
+      "ceiling_label_seen": 0.9312169312169312,
+      "probe": 0.005291005291005291,
+      "majority": 0.005291005291005291,
+      "knn10": 0.015873015873015872,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 12,
+          "probe": 0.0
+        },
+        "outros": {
+          "n": 68,
+          "probe": 0.0
+        },
+        "parcial": {
+          "n": 9,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 100,
+          "probe": 0.01
+        }
+      }
+    },
+    "sem": {
+      "n_test": 261,
+      "classes_train": 242,
+      "ceiling_label_seen": 0.9540229885057471,
+      "probe": 0.06513409961685823,
+      "majority": 0.06130268199233716,
+      "knn10": 0.06130268199233716,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 43,
+          "probe": 0.046511627906976744
+        },
+        "outros": {
+          "n": 68,
+          "probe": 0.04411764705882353
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.13333333333333333
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.07407407407407407
+        }
+      }
+    },
+    "fon": {
+      "n_test": 169,
+      "classes_train": 490,
+      "ceiling_label_seen": 0.9349112426035503,
+      "probe": 0.011834319526627219,
+      "majority": 0.01775147928994083,
+      "knn10": 0.011834319526627219,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "outros": {
+          "n": 66,
+          "probe": 0.030303030303030304
+        },
+        "parcial": {
+          "n": 8,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 95,
+          "probe": 0.0
+        }
+      }
+    },
+    "sem_n": {
+      "n_test": 267,
+      "classes_train": 295,
+      "ceiling_label_seen": 0.947565543071161,
+      "probe": 0.06367041198501873,
+      "majority": 0.0599250936329588,
+      "knn10": 0.0599250936329588,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 44,
+          "probe": 0.045454545454545456
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.0410958904109589
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.13333333333333333
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.07407407407407407
+        }
+      }
+    },
+    "fon_n": {
+      "n_test": 267,
+      "classes_train": 1050,
+      "ceiling_label_seen": 0.7940074906367042,
+      "probe": 0.00749063670411985,
+      "majority": 0.011235955056179775,
+      "knn10": 0.003745318352059925,
+      "alpha": 100000.0,
+      "por_tipo": {
+        "indefinido": {
+          "n": 44,
+          "probe": 0.0
+        },
+        "outros": {
+          "n": 73,
+          "probe": 0.0273972602739726
+        },
+        "parcial": {
+          "n": 15,
+          "probe": 0.0
+        },
+        "形声": {
+          "n": 135,
+          "probe": 0.0
+        }
+      }
+    },
+    "leaves": {
+      "n_test": 278,
+      "probe": 0.08926858513189447,
+      "majority": 0.08447242206235012
+    }
+  },
+  "pares_minimos": {
+    "mesmo_fonetico_青": [
+      {
+        "char": "清",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "氵",
+        "sem_n_pred": "氵",
+        "sem_n_ok": true,
+        "fon_n_ouro": "青",
+        "fon_n_pred": "寸",
+        "fon_n_ok": false,
+        "sem_ouro": "氵",
+        "sem_pred": "氵",
+        "sem_ok": true
+      },
+      {
+        "char": "晴",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "日",
+        "sem_n_pred": "氵",
+        "sem_n_ok": false,
+        "fon_n_ouro": "青",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "日",
+        "sem_pred": "氵",
+        "sem_ok": false
+      },
+      {
+        "char": "请",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "讠",
+        "sem_n_pred": "口",
+        "sem_n_ok": false,
+        "fon_n_ouro": "青",
+        "fon_n_pred": "口",
+        "fon_n_ok": false,
+        "sem_ouro": "讠",
+        "sem_pred": "口",
+        "sem_ok": false
+      },
+      {
+        "char": "蜻",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "虫",
+        "sem_n_pred": "艹",
+        "sem_n_ok": false,
+        "fon_n_ouro": "青",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "虫",
+        "sem_pred": "虫",
+        "sem_ok": true
+      }
+    ],
+    "mesmo_semantico_氵": [
+      {
+        "char": "江",
+        "status": "ok",
+        "tipo": "outros",
+        "reservado": false,
+        "sem_n_ouro": "氵",
+        "sem_n_pred": "氵",
+        "sem_n_ok": true,
+        "fon_n_ouro": "工",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "氵",
+        "sem_pred": "氵",
+        "sem_ok": true,
+        "fon_ouro": "工",
+        "fon_pred": "木",
+        "fon_ok": false
+      },
+      {
+        "char": "河",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "氵",
+        "sem_n_pred": "氵",
+        "sem_n_ok": true,
+        "fon_n_ouro": "可",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "氵",
+        "sem_pred": "氵",
+        "sem_ok": true,
+        "fon_ouro": "可",
+        "fon_pred": "木",
+        "fon_ok": false
+      },
+      {
+        "char": "洗",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "氵",
+        "sem_n_pred": "氵",
+        "sem_n_ok": true,
+        "fon_n_ouro": "先",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "氵",
+        "sem_pred": "氵",
+        "sem_ok": true,
+        "fon_ouro": "先",
+        "fon_pred": "木",
+        "fon_ok": false
+      },
+      {
+        "char": "流",
+        "status": "ok",
+        "tipo": "outros",
+        "reservado": false,
+        "sem_n_ouro": "氵",
+        "sem_n_pred": "氵",
+        "sem_n_ok": true,
+        "fon_n_ouro": "巟",
+        "fon_n_pred": "寸",
+        "fon_n_ok": false,
+        "sem_ouro": "氵",
+        "sem_pred": "氵",
+        "sem_ok": true,
+        "fon_ouro": "巟",
+        "fon_pred": "寸",
+        "fon_ok": false
+      }
+    ],
+    "fonetico_com_sentido_莫": [
+      {
+        "char": "摸",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "扌",
+        "sem_n_pred": "扌",
+        "sem_n_ok": true,
+        "fon_n_ouro": "莫",
+        "fon_n_pred": "口",
+        "fon_n_ok": false,
+        "sem_ouro": "扌",
+        "sem_pred": "扌",
+        "sem_ok": true,
+        "fon_ouro": "莫",
+        "fon_pred": "口",
+        "fon_ok": false
+      },
+      {
+        "char": "模",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": true,
+        "sem_n_ouro": "木",
+        "sem_n_pred": "扌",
+        "sem_n_ok": false,
+        "fon_n_ouro": "莫",
+        "fon_n_pred": "隹",
+        "fon_n_ok": false,
+        "sem_ouro": "木",
+        "sem_pred": "扌",
+        "sem_ok": false,
+        "fon_ouro": "莫",
+        "fon_pred": "隹",
+        "fon_ok": false
+      },
+      {
+        "char": "幕",
+        "status": "ok",
+        "tipo": "indefinido",
+        "reservado": false,
+        "sem_n_ouro": "艹",
+        "sem_n_pred": "氵",
+        "sem_n_ok": false,
+        "fon_n_ouro": "TMB/<旦,大,巾>",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "艹",
+        "sem_pred": "氵",
+        "sem_ok": false
+      }
+    ],
+    "fonetico_com_sentido_加": [
+      {
+        "char": "枷",
+        "status": "ok",
+        "tipo": "形声",
+        "reservado": false,
+        "sem_n_ouro": "木",
+        "sem_n_pred": "扌",
+        "sem_n_ok": false,
+        "fon_n_ouro": "加",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "sem_ouro": "木",
+        "sem_pred": "扌",
+        "sem_ok": false
+      },
+      {
+        "char": "痂",
+        "status": "fora da planilha"
+      },
+      {
+        "char": "贺",
+        "status": "ok",
+        "tipo": "outros",
+        "reservado": false,
+        "sem_n_ouro": "加",
+        "sem_n_pred": "讠",
+        "sem_n_ok": false,
+        "fon_n_ouro": "贝",
+        "fon_n_pred": "木",
+        "fon_n_ok": false,
+        "fon_ouro": "贝",
+        "fon_pred": "木",
+        "fon_ok": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+ "pixels|1ficha|op": {
+  "n": 298,
+  "sonda": 254,
+  "knn10": 258,
+  "majoritaria": 190,
+  "classe_vista": 298,
+  "alpha": 1000.0
+ },
+ "pixels|1ficha|c0": {
+  "n": 279,
+  "sonda": 221,
+  "knn10": 220,
+  "majoritaria": 18,
+  "classe_vista": 263,
+  "alpha": 1000.0
+ },
+ "pixels|1ficha|c1": {
+  "n": 203,
+  "sonda": 88,
+  "knn10": 95,
+  "majoritaria": 2,
+  "classe_vista": 189,
+  "alpha": 1000.0
+ },
+ "pixels|todos|op": {
+  "n": 312,
+  "sonda": 267,
+  "knn10": 271,
+  "majoritaria": 198,
+  "classe_vista": 312,
+  "alpha": 1000.0
+ },
+ "pixels|todos|c0": {
+  "n": 293,
+  "sonda": 231,
+  "knn10": 230,
+  "majoritaria": 18,
+  "classe_vista": 277,
+  "alpha": 1000.0
+ },
+ "pixels|todos|c1": {
+  "n": 212,
+  "sonda": 93,
+  "knn10": 99,
+  "majoritaria": 2,
+  "classe_vista": 197,
+  "alpha": 1000.0
+ },
+ "resnet18|1ficha|op": {
+  "n": 298,
+  "sonda": 242,
+  "knn10": 238,
+  "majoritaria": 190,
+  "classe_vista": 298,
+  "alpha": 100.0
+ },
+ "resnet18|1ficha|c0": {
+  "n": 279,
+  "sonda": 212,
+  "knn10": 172,
+  "majoritaria": 18,
+  "classe_vista": 263,
+  "alpha": 100.0
+ },
+ "resnet18|1ficha|c1": {
+  "n": 203,
+  "sonda": 92,
+  "knn10": 72,
+  "majoritaria": 2,
+  "classe_vista": 189,
+  "alpha": 1000.0
+ },
+ "resnet18|todos|op": {
+  "n": 312,
+  "sonda": 254,
+  "knn10": 250,
+  "majoritaria": 198,
+  "classe_vista": 312,
+  "alpha": 100.0
+ },
+ "resnet18|todos|c0": {
+  "n": 293,
+  "sonda": 223,
+  "knn10": 180,
+  "majoritaria": 18,
+  "classe_vista": 277,
+  "alpha": 100.0
+ },
+ "resnet18|todos|c1": {
+  "n": 212,
+  "sonda": 96,
+  "knn10": 74,
+  "majoritaria": 2,
+  "classe_vista": 197,
+  "alpha": 1000.0
+ }
+}

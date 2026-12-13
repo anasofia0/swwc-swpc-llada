@@ -1,0 +1,74 @@
+{
+  "palavras_2mais_com_operador": 2150,
+  "classes_fino": 16,
+  "classes_familia": 9,
+  "distribuicao_familia": {
+    "MH": 782,
+    "CO": 779,
+    "SUF": 227,
+    "VO": 149,
+    "RC": 112,
+    "DC": 59,
+    "RED": 26,
+    "PRE": 14,
+    "OUTROS": 2
+  },
+  "palavra": {
+    "n": 1872,
+    "fino": {
+      "acuracia": 0.533,
+      "f1_macro": 0.319,
+      "majoritaria": 0.323,
+      "knn10": 0.528
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.323,
+      "f1_macro": 0.031,
+      "majoritaria": 0.323,
+      "knn10": 0.262
+    },
+    "familia": {
+      "acuracia": 0.652,
+      "f1_macro": 0.364,
+      "majoritaria": 0.374,
+      "knn10": 0.651
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.373,
+      "f1_macro": 0.078,
+      "majoritaria": 0.374,
+      "knn10": 0.357
+    }
+  },
+  "partes": {
+    "n": 2028,
+    "fino": {
+      "acuracia": 0.532,
+      "f1_macro": 0.279,
+      "majoritaria": 0.332,
+      "knn10": 0.516
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.332,
+      "f1_macro": 0.031,
+      "majoritaria": 0.332,
+      "knn10": 0.255
+    },
+    "familia": {
+      "acuracia": 0.643,
+      "f1_macro": 0.387,
+      "majoritaria": 0.382,
+      "knn10": 0.637
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.377,
+      "f1_macro": 0.078,
+      "majoritaria": 0.382,
+      "knn10": 0.356
+    }
+  }
+}
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(

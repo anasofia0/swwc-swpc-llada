@@ -1,0 +1,15 @@
+# equivalences.yaml — equivalências oficiais do protocolo XS-BNF (seção 4), decididas pelo professor (seção 8).
+# Enquanto estiver vazio, nada é equivalente além da normalização (NFC, largura total, espaços, ( ) -> < >).
+version: none
+
+# expand: folha que vale pela sua forma expandida (aplicada à resposta e ao gabarito antes de comparar).
+# Exemplo, se o professor aceitar a macro 喿 no lugar da forma expandida:
+#   expand:
+#     喿: "TB/<TB/<口,LR/<口,口>>,木>"
+expand: {}
+
+# pairs: pares de expressões declaradas iguais.
+# Exemplo:
+#   pairs:
+#     - ["MH‡<白,雪>", "MH-SIM/<雪,白>"]
+pairs: []

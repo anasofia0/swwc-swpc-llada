@@ -1,0 +1,14 @@
+model: B0
+base_model: GSAI-ML/LLaDA-8B-Instruct
+checkpoint: original (sem treino)
+mode: no_think
+seed: 0
+temperature: 0.0
+decoding: {sampler: LLaDA low-confidence remasking, canvas_tokens: 512, block_length: 32, steps_per_block: 32, stop: after the block containing EOS}
+hardware: "2 GPUs de 16 GB, float16, modelo dividido"
+testset_version: XS-BNF-test-v0.1-draft-d1
+testset_sha256:
+  swpc_XS-BNF-test-v0.1-draft-d1.jsonl: 831b80a5c661850a479b44d87322b50ac56dd272b17a47c66503781328156e2d
+  swwc_XS-BNF-test-v0.1-draft-d1.jsonl: 6012a6b845aced1363d5e7e0a602ffa48374009f8144d27f49225265759d2260
+  swpc_code_table.tsv: 41583bc396ba59eb6d7a639e048d938669e2be1cebb5d52f8f3afab885463042
+  gold_changes.md: e1457d3bece33bafd74d52a70b63caae43a9cbb23b4669cf8b4c62722014aad2

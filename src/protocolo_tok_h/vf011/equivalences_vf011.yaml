@@ -1,0 +1,7 @@
+# Análise de sensibilidade (NÃO é o arquivo oficial do professor): as macros da planilha VF011 valem pela forma expandida.
+# Na VF011, 喿 (código Ku) e 叕 (código Cc_4) são folhas; no gabarito do protocolo, aparecem expandidas.
+version: vf011-macros
+expand:
+  喿: "TB/<TB/<口,LR/<口,口>>,木>"
+  叕: "TB/<LR/<又,又>,LR/<又,又>>"
+pairs: []

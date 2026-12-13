@@ -1,0 +1,355 @@
+{
+ "A1_cobertura": {
+  "compostos_treino": {
+   "n": 2900,
+   "1_token": 2732,
+   "pct_1": 94.2,
+   "dist_pecas": {
+    "1": 2732,
+    "2": 162,
+    "3": 6
+   }
+  },
+  "compostos_reservados": {
+   "n": 312,
+   "1_token": 298,
+   "pct_1": 95.5,
+   "dist_pecas": {
+    "1": 298,
+    "2": 14
+   }
+  },
+  "folhas": {
+   "n": 588,
+   "1_token": 448,
+   "pct_1": 76.2,
+   "dist_pecas": {
+    "1": 448,
+    "2": 115,
+    "3": 13,
+    "4": 12
+   }
+  },
+  "sem": {
+   "n": 257,
+   "1_token": 174,
+   "pct_1": 67.7,
+   "dist_pecas": {
+    "1": 174,
+    "2": 72,
+    "3": 4,
+    "4": 6,
+    "5": 1
+   }
+  },
+  "fon": {
+   "n": 501,
+   "1_token": 417,
+   "pct_1": 83.2,
+   "dist_pecas": {
+    "1": 417,
+    "2": 67,
+    "3": 10,
+    "4": 7
+   }
+  }
+ },
+ "A2_contexto": {
+  "prompt": {
+   "mesmo_id": 3212
+  },
+  "exemplos_prompt": [],
+  "resposta_com_espacos": {
+   "espaco_colado": 3230,
+   "mesmo_id": 4489
+  },
+  "exemplos_resposta": [
+   {
+    "folha": "口",
+    "isolado": [
+     "åı£"
+    ],
+    "na_resposta": [
+     "Ġåı£"
+    ]
+   },
+   {
+    "folha": "五",
+    "isolado": [
+     "äºĶ"
+    ],
+    "na_resposta": [
+     "ĠäºĶ"
+    ]
+   },
+   {
+    "folha": "至",
+    "isolado": [
+     "èĩ³"
+    ],
+    "na_resposta": [
+     "Ġèĩ³"
+    ]
+   },
+   {
+    "folha": "口",
+    "isolado": [
+     "åı£"
+    ],
+    "na_resposta": [
+     "Ġåı£"
+    ]
+   },
+   {
+    "folha": "天",
+    "isolado": [
+     "å¤©"
+    ],
+    "na_resposta": [
+     "Ġå¤©"
+    ]
+   },
+   {
+    "folha": "正",
+    "isolado": [
+     "æŃ£"
+    ],
+    "na_resposta": [
+     "ĠæŃ£"
+    ]
+   },
+   {
+    "folha": "求",
+    "isolado": [
+     "æ±Ĥ"
+    ],
+    "na_resposta": [
+     "Ġæ±Ĥ"
+    ]
+   },
+   {
+    "folha": "页",
+    "isolado": [
+     "é¡µ"
+    ],
+    "na_resposta": [
+     "Ġé¡µ"
+    ]
+   }
+  ],
+  "resposta_compacta": {
+   "mesmo_id": 7719
+  }
+ },
+ "A2_tamanho": {
+  "com_espacos_mediana": 13.0,
+  "compacto_mediana": 7.0
+ },
+ "A3_id_mediano": {
+  "compostos_treino": 12993.5,
+  "compostos_reservados": 13511.0,
+  "folhas": 3470.0
+ },
+ "A4_multificha": {
+  "n": 321,
+  "prefixos_distintos": 202,
+  "exemplos": [
+   {
+    "char": "⺌",
+    "U+": "2E8C",
+    "pecas": [
+     "â",
+     "º",
+     "Į"
+    ],
+    "mesmo_prefixo": "⺮"
+   },
+   {
+    "char": "⺮",
+    "U+": "2EAE",
+    "pecas": [
+     "â",
+     "º",
+     "®"
+    ],
+    "mesmo_prefixo": "⺌"
+   },
+   {
+    "char": "〢",
+    "U+": "3022",
+    "pecas": [
+     "ãĢ",
+     "¢"
+    ],
+    "mesmo_prefixo": ""
+   },
+   {
+    "char": "ㄐ",
+    "U+": "3110",
+    "pecas": [
+     "ãĦ",
+     "Ĳ"
+    ],
+    "mesmo_prefixo": ""
+   },
+   {
+    "char": "㐌",
+    "U+": "340C",
+    "pecas": [
+     "ã",
+     "Ĳ",
+     "Į"
+    ],
+    "mesmo_prefixo": "㐬㐫㐱"
+   },
+   {
+    "char": "㐫",
+    "U+": "342B",
+    "pecas": [
+     "ã",
+     "Ĳ",
+     "«"
+    ],
+    "mesmo_prefixo": "㐌㐬㐱"
+   }
+  ],
+  "leitura": "as peças são bytes UTF-8: o prefixo é o bloco Unicode (ordem do código), não a forma"
+ },
+ "B1_cosseno": {
+  "c0": {
+   "n": 1454,
+   "cos_componente": 0.053,
+   "cos_aleatorio": 0.045,
+   "AUC": 0.541
+  },
+  "c1": {
+   "n": 1771,
+   "cos_componente": 0.048,
+   "cos_aleatorio": 0.042,
+   "AUC": 0.524
+  },
+  "sem": {
+   "n": 1441,
+   "cos_componente": 0.055,
+   "cos_aleatorio": 0.04,
+   "AUC": 0.583
+  },
+  "fon": {
+   "n": 1686,
+   "cos_componente": 0.048,
+   "cos_aleatorio": 0.04,
+   "AUC": 0.54
+  },
+  "mesma_silaba_sem_componente": {
+   "n": 2913,
+   "cos_par": 0.059,
+   "cos_aleatorio": 0.044,
+   "AUC": 0.585
+  }
+ },
+ "B2_vizinhos10": {
+  "embedding": {
+   "algum_componente": 17.5,
+   "mesmo_sem": 11.7,
+   "mesmo_fon": 0.8,
+   "mesma_silaba": 3.1
+  },
+  "aleatorio": {
+   "algum_componente": 4.9,
+   "mesmo_sem": 2.2,
+   "mesmo_fon": 0.1,
+   "mesma_silaba": 0.4
+  },
+  "exemplos": {
+   "河": "桥海沟江树村街湖庙洞",
+   "妈": "爹爸姨孩嫂姐姑婶舅帅",
+   "清": "明浊回消情旧红风凝聪",
+   "想": "找说写话问像叹烧动会",
+   "松": "桦青阿彭柏沙琼雄新昆",
+   "唱": "骂颂诵棋挂抢奏戏馏痛"
+  }
+ },
+ "B3_norma": {
+  "spearman_norma_id": -0.87,
+  "norma_mediana_treino": 8.721,
+  "norma_mediana_reservados": 8.682
+ },
+ "C1_saida_da_entrada": {
+  "n": 800,
+  "rank_proprio_mediano": 21328,
+  "top1_proprio_pct": 0.1,
+  "top100_proprio_pct": 1.8,
+  "rank_componente_mediano": {
+   "c0": 57624,
+   "fon": 57310,
+   "c1": 52981,
+   "sem": 56544
+  },
+  "componente_no_top100_pct": {
+   "c0": 0.3,
+   "fon": 0.0,
+   "c1": 0.2,
+   "sem": 0.5
+  },
+  "vocabulario": 126464
+ },
+ "C2_entrada_x_saida": {
+  "sobreposicao_vizinhos10_pct": 12.7,
+  "saida": {
+   "algum_componente": 13.2,
+   "mesmo_sem": 6.7,
+   "mesmo_fon": 1.3,
+   "mesma_silaba": 4.1
+  }
+ },
+ "C3_norma_saida": {
+  "spearman_norma_saida_id_han": 0.505
+ },
+ "C4_composicao": {
+  "n": 859,
+  "candidatos": 3030,
+  "rank_mediano": 683,
+  "top1_pct": 1.0,
+  "top10_pct": 4.9,
+  "acaso_rank_mediano": 1515
+ },
+ "D_modelo_ajustado": {
+  "caractere": {
+   "1 token": {
+    "n": 203,
+    "c1_ok_pct": 11.3
+   },
+   "2+ tokens": {
+    "n": 9,
+    "c1_ok_pct": 0.0
+   }
+  },
+  "2o_componente": {
+   "1 token": {
+    "n": 172,
+    "c1_ok_pct": 12.8
+   },
+   "2+ tokens": {
+    "n": 40,
+    "c1_ok_pct": 2.5
+   }
+  },
+  "2o_componente_por_id": {
+   "frequente": {
+    "n": 58,
+    "c1_ok_pct": 10.3
+   },
+   "medio": {
+    "n": 58,
+    "c1_ok_pct": 10.3
+   },
+   "raro": {
+    "n": 56,
+    "c1_ok_pct": 17.9
+   }
+  },
+  "erros_c1_previsto_mais_frequente_pct": 51.7,
+  "erros_c1_n": 147,
+  "erros_c1_cos_previsto_certo": 0.035
+ }
+}

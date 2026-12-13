@@ -1,0 +1,3 @@
+sonda_embedding.py e comparacao_modelos.csv: do monitor, sem alterações.
+swpc_dataset.parquet: colunas char, expr (BNF_Expr_Componentes da planilha SWPC corrigida).
+heldout.parquet: os 312 caracteres reservados (mesma lista dos treinos do monitor).

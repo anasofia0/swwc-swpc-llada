@@ -1,0 +1,36 @@
+{
+  "rel_c0": {
+    "n": 2898,
+    "silaba": 6.5,
+    "silaba_ou_final": 16.0,
+    "alguma": 22.8
+  },
+  "rel_c1": {
+    "n": 2719,
+    "silaba": 44.1,
+    "silaba_ou_final": 56.8,
+    "alguma": 62.5
+  },
+  "rel_sem": {
+    "n": 2943,
+    "silaba": 3.6,
+    "silaba_ou_final": 12.5,
+    "alguma": 19.0
+  },
+  "rel_fon": {
+    "n": 2674,
+    "silaba": 47.9,
+    "silaba_ou_final": 61.4,
+    "alguma": 67.4
+  },
+  "tipos": {
+    "形声": 1643,
+    "outros": 873,
+    "indefinido": 538,
+    "parcial": 158
+  },
+  "marcador": {
+    "‡": 272,
+    "/": 2940
+  }
+}

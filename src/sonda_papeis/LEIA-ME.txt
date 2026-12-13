@@ -1,0 +1,5 @@
+sonda_embedding.py, sonda_swwc.py e comparacao_modelos.csv: do monitor, sem alterações.
+sonda_papeis.py: sonda por papel (semântico x fonético), pares mínimos e tipo 形声; importa sonda_embedding.py.
+baixar.py: baixa só o tokenizador e o embedding de entrada do Hugging Face. modelos.py: lista de modelos.
+swpc_dataset.parquet: char, expr (BNF_Expr_Componentes de SWPC-BNF_Manual_revised_17112026_..._corrigida.xlsx).
+heldout.parquet: os 312 reservados. swwc.parquet: FN_SWWC-BNF_3000 v2.2 VC 18112026.xlsx, primeira aba.

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+analises/tokenizador/cache/
+runs/
+*.safetensors
+*.bin
+*.pt
+.ipynb_checkpoints/

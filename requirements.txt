@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+scipy
+statsmodels
+scikit-learn
+pypinyin
+tokenizers
+transformers
+# só para os notebooks de treino e de protocolo (GPU):
+# torch
+# accelerate
+# peft

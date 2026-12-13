@@ -1,0 +1,3 @@
+Diagnóstico do LLaDA no SWPC (grupo Diffusion). Use com diagnostico_kaggle.ipynb.
+ids/ids.txt: CJKVI IDS (https://github.com/cjkvi/cjkvi-ids), baseado no CHISE IDS; licença no README.
+fonte/: Noto Sans SC (SIL Open Font License 1.1).

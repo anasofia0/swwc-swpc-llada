@@ -1,0 +1,2 @@
+ids/ids.txt (CJKVI IDS) e fonte/NotoSansSC-Regular.otf não estão no repositório; estão em diffusion_dados_diagnostico.zip
+(anexo da Release). Origem: https://github.com/cjkvi/cjkvi-ids e Noto Sans SC (SIL OFL 1.1).

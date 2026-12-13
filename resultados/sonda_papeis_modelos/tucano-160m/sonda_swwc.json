@@ -1,0 +1,46 @@
+{
+  "palavras_2mais_com_operador": 2150,
+  "classes_fino": 16,
+  "classes_familia": 9,
+  "distribuicao_familia": {
+    "MH": 782,
+    "CO": 779,
+    "SUF": 227,
+    "VO": 149,
+    "RC": 112,
+    "DC": 59,
+    "RED": 26,
+    "PRE": 14,
+    "OUTROS": 2
+  },
+  "palavra": {
+    "n": 0
+  },
+  "partes": {
+    "n": 88,
+    "fino": {
+      "acuracia": 0.42,
+      "f1_macro": 0.326,
+      "majoritaria": 0.193,
+      "knn10": 0.351
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.17,
+      "f1_macro": 0.029,
+      "majoritaria": 0.193,
+      "knn10": 0.158
+    },
+    "familia": {
+      "acuracia": 0.603,
+      "f1_macro": 0.198,
+      "majoritaria": 0.602,
+      "knn10": 0.613
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.602,
+      "f1_macro": 0.18,
+      "majoritaria": 0.602,
+      "knn10": 0.547
+    }
+  }
+}

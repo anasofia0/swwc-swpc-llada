@@ -1,0 +1,38 @@
+{
+  "name": "Grupo Diffusion, SWWC: base SWWC + dados de treino (palavras, braços W/W_esp)",
+  "sources": [
+    "SWWC: 3001 palavras (swwc.xlsx)",
+    "SFT: 1841 itens, 3682 exemplos (treino_SWWC.jsonl)"
+  ],
+  "items": {
+    "SWWC-T2-B06": "exact",
+    "SWWC-T3-B06": "exact",
+    "SWWC-T2-B07": "exact",
+    "SWWC-T3-B07": "exact",
+    "SWWC-T2-B11": "exact",
+    "SWWC-T3-B11": "exact",
+    "SWWC-T2-B12": "exact",
+    "SWWC-T3-B12": "exact",
+    "SWWC-T2-B22": "exact",
+    "SWWC-T3-B22": "exact",
+    "SWWC-T2-B24": "exact",
+    "SWWC-T3-B24": "exact",
+    "SWWC-T2-B32": "exact",
+    "SWWC-T3-B32": "exact",
+    "SWWC-T2-B35": "exact",
+    "SWWC-T3-B35": "exact"
+  },
+  "counts": {
+    "SWWC T2": {
+      "mantidos": 29,
+      "retirados (exato)": 8
+    },
+    "SWWC T3": {
+      "mantidos": 87,
+      "retirados (exato)": 24
+    },
+    "SWWC T5": {
+      "mantidos": 20
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "palavras_2mais_com_operador": 2150,
+  "classes_fino": 16,
+  "classes_familia": 9,
+  "distribuicao_familia": {
+    "MH": 782,
+    "CO": 779,
+    "SUF": 227,
+    "VO": 149,
+    "RC": 112,
+    "DC": 59,
+    "RED": 26,
+    "PRE": 14,
+    "OUTROS": 2
+  },
+  "palavra": {
+    "n": 54,
+    "fino": {
+      "acuracia": 0.502,
+      "f1_macro": 0.14,
+      "majoritaria": 0.482,
+      "knn10": 0.482
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.482,
+      "f1_macro": 0.105,
+      "majoritaria": 0.482,
+      "knn10": 0.482
+    },
+    "familia": {
+      "acuracia": 0.665,
+      "f1_macro": 0.414,
+      "majoritaria": 0.556,
+      "knn10": 0.575
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.556,
+      "f1_macro": 0.15,
+      "majoritaria": 0.556,
+      "knn10": 0.556
+    }
+  },
+  "partes": {
+    "n": 1996,
+    "fino": {
+      "acuracia": 0.528,
+      "f1_macro": 0.302,
+      "majoritaria": 0.328,
+      "knn10": 0.5
+    },
+    "fino_aleatorio": {
+      "acuracia": 0.328,
+      "f1_macro": 0.031,
+      "majoritaria": 0.328,
+      "knn10": 0.239
+    },
+    "familia": {
+      "acuracia": 0.649,
+      "f1_macro": 0.417,
+      "majoritaria": 0.378,
+      "knn10": 0.627
+    },
+    "familia_aleatorio": {
+      "acuracia": 0.375,
+      "f1_macro": 0.073,
+      "majoritaria": 0.378,
+      "knn10": 0.355
+    }
+  }
+}
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 1 members, which is less than n_splits=5.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/sklearn/model_selection/_split.py:805: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=5.
+  warnings.warn(

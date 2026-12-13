@@ -1,0 +1,92 @@
+{
+ "tok": {
+  "exemplos": 32852,
+  "por_epoca": 8213,
+  "por_tarefa_epoca0": {
+   "expr": 2015,
+   "passo": 1230,
+   "replay": 747,
+   "dic_cp": 668,
+   "dic_pc": 664,
+   "ver": 594,
+   "comp": 579,
+   "seq": 578,
+   "op": 578,
+   "rev": 571
+  }
+ },
+ "zh": {
+  "exemplos": 26992,
+  "por_epoca": 6748,
+  "por_tarefa_epoca0": {
+   "expr": 2015,
+   "passo": 1230,
+   "replay": 614,
+   "ver": 594,
+   "comp": 579,
+   "seq": 578,
+   "op": 578,
+   "rev": 571
+  }
+ },
+ "txt": {
+  "exemplos": 32852,
+  "por_epoca": 8213,
+  "por_tarefa_epoca0": {
+   "expr": 2015,
+   "passo": 1230,
+   "replay": 747,
+   "dic_cp": 668,
+   "dic_pc": 664,
+   "ver": 594,
+   "comp": 579,
+   "seq": 578,
+   "op": 578,
+   "rev": 571
+  }
+ },
+ "tok_h": {
+  "exemplos": 37292,
+  "por_epoca": 9323,
+  "por_tarefa_epoca0": {
+   "hier": 1984,
+   "expr": 1719,
+   "replay": 848,
+   "dic_cp": 668,
+   "dic_pc": 664,
+   "ver": 612,
+   "seq": 608,
+   "rev": 590,
+   "op": 552,
+   "passo": 551,
+   "comp": 538
+  }
+ },
+ "zh_h": {
+  "exemplos": 31432,
+  "por_epoca": 7858,
+  "por_tarefa_epoca0": {
+   "hier": 1984,
+   "expr": 1719,
+   "replay": 715,
+   "ver": 612,
+   "seq": 608,
+   "rev": 590,
+   "op": 552,
+   "passo": 551,
+   "comp": 538
+  }
+ },
+ "avaliacao": {
+  "dicionario/dic_cp": 120,
+  "geral/geral": 20,
+  "reservado/expr": 312,
+  "reservado/expr_fora": 312,
+  "reservado/hier": 312,
+  "reservado/op": 100,
+  "reservado/passo": 312,
+  "treino/expr": 150,
+  "treino/hier": 150,
+  "treino/passo": 150
+ }
+}

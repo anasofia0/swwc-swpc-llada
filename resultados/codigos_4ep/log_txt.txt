@@ -1,0 +1,132 @@
+=== llada_cod_txt_s0: 32852 exemplos de treino, 1476 itens de avaliação
+`torch_dtype` is deprecated! Use `dtype` instead!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797030207.438704   44348 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797030207.505928   44348 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F AVX512_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797030210.909465   44348 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1797030210.910025   44348 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+
+Loading checkpoint shards:   0%|          | 0/6 [00:00<?, ?it/s]
+Loading checkpoint shards:  17%|█▋        | 1/6 [00:04<00:22,  4.40s/it]
+Loading checkpoint shards:  33%|███▎      | 2/6 [00:11<00:24,  6.11s/it]
+Loading checkpoint shards:  50%|█████     | 3/6 [00:18<00:18,  6.24s/it]
+Loading checkpoint shards:  67%|██████▋   | 4/6 [00:26<00:14,  7.22s/it]
+Loading checkpoint shards:  83%|████████▎ | 5/6 [00:35<00:07,  7.84s/it]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:42<00:00,  7.35s/it]
+Loading checkpoint shards: 100%|██████████| 6/6 [00:42<00:00,  7.03s/it]
+  GSAI-ML/LLaDA-8B-Instruct | torch.bfloat16 | auto | mapa: ['0'] | máscara 126336 | eos 126081
+  32852 exemplos em 4 épocas, 2054 passos, torch.bfloat16
+  2.2 s por passo: previsão de 1.2 h até o fim do treino
+  {"step": 25, "epoca": 1, "loss": 0.8661021794378757, "min": 0.9}
+  {"step": 50, "epoca": 1, "loss": 0.47170212971046566, "min": 1.8}
+  {"step": 75, "epoca": 1, "loss": 0.4183123027160764, "min": 2.6}
+  {"step": 100, "epoca": 1, "loss": 0.3885289535485208, "min": 3.4}
+  {"step": 125, "epoca": 1, "loss": 0.3956523481803015, "min": 4.4}
+  {"step": 150, "epoca": 1, "loss": 0.3766527584940195, "min": 5.2}
+  {"step": 175, "epoca": 1, "loss": 0.34220363181084396, "min": 6.1}
+  {"step": 200, "epoca": 1, "loss": 0.35082230366300793, "min": 7.0}
+  {"step": 225, "epoca": 1, "loss": 0.3174064568663016, "min": 7.9}
+  {"step": 250, "epoca": 1, "loss": 0.4622035524249077, "min": 8.7}
+  {"step": 275, "epoca": 1, "loss": 0.395395026691258, "min": 9.5}
+  {"step": 300, "epoca": 1, "loss": 0.3138424773141742, "min": 10.4}
+  {"step": 325, "epoca": 1, "loss": 0.350370340407826, "min": 11.3}
+  {"step": 350, "epoca": 1, "loss": 0.36859085430620325, "min": 12.2}
+  {"step": 375, "epoca": 1, "loss": 0.3378340081870556, "min": 13.1}
+  {"step": 400, "epoca": 1, "loss": 0.31594820965081455, "min": 14.1}
+  {"step": 425, "epoca": 1, "loss": 0.29932285625487565, "min": 14.9}
+  {"step": 450, "epoca": 1, "loss": 0.32131696672411636, "min": 15.8}
+  {"step": 475, "epoca": 1, "loss": 0.37033243611454963, "min": 16.6}
+  {"step": 500, "epoca": 1, "loss": 0.34519475542008876, "min": 17.5}
+  {"step": 525, "epoca": 2, "loss": 0.3727165021188557, "min": 18.4}
+  {"step": 550, "epoca": 2, "loss": 0.3184783486556262, "min": 19.3}
+  {"step": 575, "epoca": 2, "loss": 0.3102691766247153, "min": 20.2}
+  {"step": 600, "epoca": 2, "loss": 0.335557818710804, "min": 21.0}
+  {"step": 625, "epoca": 2, "loss": 0.3225468188896775, "min": 22.0}
+  {"step": 650, "epoca": 2, "loss": 0.30407313697272914, "min": 22.8}
+  {"step": 675, "epoca": 2, "loss": 0.38289687380194665, "min": 23.7}
+  {"step": 700, "epoca": 2, "loss": 0.3901617443561554, "min": 24.6}
+  {"step": 725, "epoca": 2, "loss": 0.2943666883930564, "min": 25.4}
+  {"step": 750, "epoca": 2, "loss": 0.3258241256326437, "min": 26.3}
+  {"step": 775, "epoca": 2, "loss": 0.3269212283939123, "min": 27.1}
+  {"step": 800, "epoca": 2, "loss": 0.29494556300342084, "min": 27.9}
+  {"step": 825, "epoca": 2, "loss": 0.31355648236349226, "min": 28.9}
+  {"step": 850, "epoca": 2, "loss": 0.32108296860940755, "min": 29.7}
+  {"step": 875, "epoca": 2, "loss": 0.3215745420753956, "min": 30.6}
+  {"step": 900, "epoca": 2, "loss": 0.260627781227231, "min": 31.4}
+  {"step": 925, "epoca": 2, "loss": 0.3329313986375928, "min": 32.3}
+  {"step": 950, "epoca": 2, "loss": 0.29411762083880605, "min": 33.2}
+  {"step": 975, "epoca": 2, "loss": 0.32176988435909154, "min": 34.0}
+  {"step": 1000, "epoca": 2, "loss": 0.33651416217209773, "min": 34.8}
+  {"step": 1025, "epoca": 2, "loss": 0.3049390319548547, "min": 35.8}
+  {"step": 1050, "epoca": 3, "loss": 0.30017171930521724, "min": 36.7}
+  {"step": 1075, "epoca": 3, "loss": 0.2929066124558449, "min": 37.6}
+  {"step": 1100, "epoca": 3, "loss": 0.36345214519649743, "min": 38.4}
+  {"step": 1125, "epoca": 3, "loss": 0.27461827635765074, "min": 39.3}
+  {"step": 1150, "epoca": 3, "loss": 0.37040307704359293, "min": 40.2}
+  {"step": 1175, "epoca": 3, "loss": 0.3017259705811739, "min": 41.0}
+  {"step": 1200, "epoca": 3, "loss": 0.24432144723832608, "min": 41.9}
+  {"step": 1225, "epoca": 3, "loss": 0.2733482731506228, "min": 42.8}
+  {"step": 1250, "epoca": 3, "loss": 0.2823395453218109, "min": 43.7}
+  {"step": 1275, "epoca": 3, "loss": 0.2894562159347697, "min": 44.5}
+  {"step": 1300, "epoca": 3, "loss": 0.2725323576852679, "min": 45.3}
+  {"step": 1325, "epoca": 3, "loss": 0.27873551651835443, "min": 46.2}
+  {"step": 1350, "epoca": 3, "loss": 0.263544168882072, "min": 47.1}
+  {"step": 1375, "epoca": 3, "loss": 0.29525327794253825, "min": 47.9}
+  {"step": 1400, "epoca": 3, "loss": 0.30029642165638504, "min": 48.8}
+  {"step": 1425, "epoca": 3, "loss": 0.32665772923268377, "min": 49.7}
+  {"step": 1450, "epoca": 3, "loss": 0.28475875660777095, "min": 50.6}
+  {"step": 1475, "epoca": 3, "loss": 0.26062007462605835, "min": 51.4}
+  {"step": 1500, "epoca": 3, "loss": 0.3363243014877662, "min": 52.3}
+  {"step": 1525, "epoca": 3, "loss": 0.2550815040105954, "min": 53.2}
+  {"step": 1550, "epoca": 4, "loss": 0.2789847759948093, "min": 54.0}
+  {"step": 1575, "epoca": 4, "loss": 0.2514700756408274, "min": 55.0}
+  {"step": 1600, "epoca": 4, "loss": 0.27473753288388253, "min": 55.9}
+  {"step": 1625, "epoca": 4, "loss": 0.24967656244523823, "min": 56.7}
+  {"step": 1650, "epoca": 4, "loss": 0.27041703622788194, "min": 57.6}
+  {"step": 1675, "epoca": 4, "loss": 0.23911478159949184, "min": 58.6}
+  {"step": 1700, "epoca": 4, "loss": 0.2206433792039752, "min": 59.4}
+  {"step": 1725, "epoca": 4, "loss": 0.32346800964325667, "min": 60.3}
+  {"step": 1750, "epoca": 4, "loss": 0.27156144792650594, "min": 61.2}
+  {"step": 1775, "epoca": 4, "loss": 0.3044881789153442, "min": 62.0}
+  {"step": 1800, "epoca": 4, "loss": 0.24643712338060142, "min": 62.8}
+  {"step": 1825, "epoca": 4, "loss": 0.2040841677505523, "min": 63.7}
+  {"step": 1850, "epoca": 4, "loss": 0.25321542073041203, "min": 64.5}
+  {"step": 1875, "epoca": 4, "loss": 0.30466131066903474, "min": 65.4}
+  {"step": 1900, "epoca": 4, "loss": 0.2703581163845956, "min": 66.3}
+  {"step": 1925, "epoca": 4, "loss": 0.24597627155482768, "min": 67.2}
+  {"step": 1950, "epoca": 4, "loss": 0.3102098295558244, "min": 68.1}
+  {"step": 1975, "epoca": 4, "loss": 0.2738202947191894, "min": 68.9}
+  {"step": 2000, "epoca": 4, "loss": 0.2542064298316836, "min": 69.8}
+  {"step": 2025, "epoca": 4, "loss": 0.24260341065004468, "min": 70.7}
+  {"step": 2050, "epoca": 4, "loss": 0.25886608835309743, "min": 71.5}
+  {"step": 2054, "epoca": 4, "loss": 0.2558875633403659, "min": 71.7}
+  avaliação: 1/1476 (0.1 min)
+  avaliação: 2/1476 (0.2 min)
+  avaliação: 3/1476 (0.4 min)
+  avaliação: 6/1476 (0.5 min)
+  avaliação: 9/1476 (0.7 min)
+  avaliação: 10/1476 (0.8 min)
+  avaliação: 63/1476 (1.7 min)
+  avaliação: 65/1476 (1.8 min)
+  avaliação: 130/1476 (2.9 min)
+  avaliação: 132/1476 (3.1 min)
+  avaliação: 134/1476 (3.1 min)
+  avaliação: 135/1476 (3.2 min)
+  avaliação: 573/1476 (23.2 min)
+  avaliação: 895/1476 (38.0 min)
+  avaliação: 988/1476 (39.6 min)
+  avaliação: 1004/1476 (40.3 min)
+  avaliação: 1011/1476 (40.5 min)
+  avaliação: 1013/1476 (40.6 min)
+  avaliação: 1451/1476 (83.6 min)
+  avaliação: 1475/1476 (86.0 min)
+  avaliação: 1476/1476 (86.1 min)
+  dicionario/dic_cp: exato 0.8%
+  reservado/expr: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 0.0%, valida 87.5%, op 59.9%, c0 40.1%, c1 1.6%
+  reservado/expr_fora: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 0.0%, valida 86.5%, op 59.9%, c0 37.8%, c1 1.6%
+  reservado/op: maj_op 64.0%, op 67.0%, so_operador 100.0%
+  reservado/passo: maj_op 63.5%, maj_c0 5.8%, maj_c1 0.6%, exato 0.0%, valida 94.6%, op 63.5%, c0 42.6%, c1 1.0%, partes_ok 4.2%, formato_passo 100.0%
+  treino/expr: maj_op 58.7%, maj_c0 6.0%, maj_c1 0.0%, exato 0.0%, valida 89.3%, op 58.0%, c0 36.7%, c1 1.3%
+  treino/passo: maj_op 58.7%, maj_c0 6.0%, maj_c1 0.0%, exato 0.0%, valida 92.0%, op 59.3%, c0 39.3%, c1 2.0%, partes_ok 7.3%, formato_passo 100.0%

@@ -1,0 +1,4 @@
+SWPC com códigos de componente (planilha VF011), grupo Diffusion. Use com codigos_kaggle.ipynb.
+dados_cod/: tabela limpa, dicionário código -> parte, corpus dos braços tok e txt, avaliação, codigos.json.
+limpeza.md: o que foi corrigido na planilha.
+Replay: amostra de shibing624/alpaca-zh (Hugging Face), licença CC BY 4.0.

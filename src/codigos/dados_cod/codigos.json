@@ -1,0 +1,3342 @@
+[
+ {
+  "codigo": "Aa",
+  "token": "[Aa]",
+  "componente": "工"
+ },
+ {
+  "codigo": "Ab",
+  "token": "[Ab]",
+  "componente": "式"
+ },
+ {
+  "codigo": "Ac",
+  "token": "[Ac]",
+  "componente": "弋"
+ },
+ {
+  "codigo": "Ad",
+  "token": "[Ad]",
+  "componente": "其"
+ },
+ {
+  "codigo": "Ae",
+  "token": "[Ae]",
+  "componente": "甘"
+ },
+ {
+  "codigo": "Af",
+  "token": "[Af]",
+  "componente": "某"
+ },
+ {
+  "codigo": "Ag",
+  "token": "[Ag]",
+  "componente": "七"
+ },
+ {
+  "codigo": "Ah",
+  "token": "[Ah]",
+  "componente": "牙"
+ },
+ {
+  "codigo": "Ai",
+  "token": "[Ai]",
+  "componente": "东"
+ },
+ {
+  "codigo": "Aj",
+  "token": "[Aj]",
+  "componente": "戈"
+ },
+ {
+  "codigo": "Ak",
+  "token": "[Ak]",
+  "componente": "或"
+ },
+ {
+  "codigo": "Al",
+  "token": "[Al]",
+  "componente": "龷"
+ },
+ {
+  "codigo": "Am",
+  "token": "[Am]",
+  "componente": "黄"
+ },
+ {
+  "codigo": "An",
+  "token": "[An]",
+  "componente": "世"
+ },
+ {
+  "codigo": "Ao",
+  "token": "[Ao]",
+  "componente": "庶"
+ },
+ {
+  "codigo": "Ap",
+  "token": "[Ap]",
+  "componente": "劳"
+ },
+ {
+  "codigo": "Aq",
+  "token": "[Aq]",
+  "componente": "革"
+ },
+ {
+  "codigo": "Ar",
+  "token": "[Ar]",
+  "componente": "匚"
+ },
+ {
+  "codigo": "As",
+  "token": "[As]",
+  "componente": "艹"
+ },
+ {
+  "codigo": "At",
+  "token": "[At]",
+  "componente": "臣"
+ },
+ {
+  "codigo": "Au",
+  "token": "[Au]",
+  "componente": "丬夕"
+ },
+ {
+  "codigo": "Av",
+  "token": "[Av]",
+  "componente": "巨"
+ },
+ {
+  "codigo": "Aw",
+  "token": "[Aw]",
+  "componente": "共"
+ },
+ {
+  "codigo": "Ax",
+  "token": "[Ax]",
+  "componente": "区"
+ },
+ {
+  "codigo": "Ay",
+  "token": "[Ay]",
+  "componente": "戋"
+ },
+ {
+  "codigo": "Az",
+  "token": "[Az]",
+  "componente": "廾"
+ },
+ {
+  "codigo": "Ba",
+  "token": "[Ba]",
+  "componente": "敢"
+ },
+ {
+  "codigo": "Bb",
+  "token": "[Bb]",
+  "componente": "子"
+ },
+ {
+  "codigo": "Bc",
+  "token": "[Bc]",
+  "componente": "𠬝"
+ },
+ {
+  "codigo": "Bd",
+  "token": "[Bd]",
+  "componente": "承"
+ },
+ {
+  "codigo": "Be",
+  "token": "[Be]",
+  "componente": "乃"
+ },
+ {
+  "codigo": "Bf",
+  "token": "[Bf]",
+  "componente": "阝"
+ },
+ {
+  "codigo": "Bg",
+  "token": "[Bg]",
+  "componente": "卫"
+ },
+ {
+  "codigo": "Bh",
+  "token": "[Bh]",
+  "componente": "凵"
+ },
+ {
+  "codigo": "Bi",
+  "token": "[Bi]",
+  "componente": "函"
+ },
+ {
+  "codigo": "Bj",
+  "token": "[Bj]",
+  "componente": "圭"
+ },
+ {
+  "codigo": "Bk",
+  "token": "[Bk]",
+  "componente": "龺"
+ },
+ {
+  "codigo": "Bl",
+  "token": "[Bl]",
+  "componente": "么"
+ },
+ {
+  "codigo": "Bm",
+  "token": "[Bm]",
+  "componente": "出"
+ },
+ {
+  "codigo": "Bn",
+  "token": "[Bn]",
+  "componente": "也"
+ },
+ {
+  "codigo": "Bo",
+  "token": "[Bo]",
+  "componente": "丞"
+ },
+ {
+  "codigo": "Bp",
+  "token": "[Bp]",
+  "componente": "㔾"
+ },
+ {
+  "codigo": "Bq",
+  "token": "[Bq]",
+  "componente": "孟"
+ },
+ {
+  "codigo": "Br",
+  "token": "[Br]",
+  "componente": "免"
+ },
+ {
+  "codigo": "Bs",
+  "token": "[Bs]",
+  "componente": "耳"
+ },
+ {
+  "codigo": "Bt",
+  "token": "[Bt]",
+  "componente": "㐌"
+ },
+ {
+  "codigo": "Bu",
+  "token": "[Bu]",
+  "componente": "白"
+ },
+ {
+  "codigo": "Bv",
+  "token": "[Bv]",
+  "componente": "东一"
+ },
+ {
+  "codigo": "Bw",
+  "token": "[Bw]",
+  "componente": "考"
+ },
+ {
+  "codigo": "Bx",
+  "token": "[Bx]",
+  "componente": "卩"
+ },
+ {
+  "codigo": "By",
+  "token": "[By]",
+  "componente": "及"
+ },
+ {
+  "codigo": "Bz",
+  "token": "[Bz]",
+  "componente": "了"
+ },
+ {
+  "codigo": "Ca",
+  "token": "[Ca]",
+  "componente": "衷"
+ },
+ {
+  "codigo": "Cb",
+  "token": "[Cb]",
+  "componente": "予"
+ },
+ {
+  "codigo": "Cc",
+  "token": "[Cc]",
+  "componente": "又"
+ },
+ {
+  "codigo": "Cc_4",
+  "token": "[Cc_4]",
+  "componente": "叕"
+ },
+ {
+  "codigo": "Cd",
+  "token": "[Cd]",
+  "componente": "参"
+ },
+ {
+  "codigo": "Ce",
+  "token": "[Ce]",
+  "componente": "能"
+ },
+ {
+  "codigo": "Cf",
+  "token": "[Cf]",
+  "componente": "𢀖"
+ },
+ {
+  "codigo": "Cg",
+  "token": "[Cg]",
+  "componente": "马"
+ },
+ {
+  "codigo": "Cg↑",
+  "token": "[Cg↑]",
+  "componente": "馬"
+ },
+ {
+  "codigo": "Ch",
+  "token": "[Ch]",
+  "componente": "𠬤"
+ },
+ {
+  "codigo": "Ci",
+  "token": "[Ci]",
+  "componente": "矛"
+ },
+ {
+  "codigo": "Cj",
+  "token": "[Cj]",
+  "componente": "叁"
+ },
+ {
+  "codigo": "Ck",
+  "token": "[Ck]",
+  "componente": "台"
+ },
+ {
+  "codigo": "Cl",
+  "token": "[Cl]",
+  "componente": "舆"
+ },
+ {
+  "codigo": "Cm",
+  "token": "[Cm]",
+  "componente": "夗"
+ },
+ {
+  "codigo": "Cn",
+  "token": "[Cn]",
+  "componente": "巴"
+ },
+ {
+  "codigo": "Co",
+  "token": "[Co]",
+  "componente": "垒"
+ },
+ {
+  "codigo": "Cp",
+  "token": "[Cp]",
+  "componente": "圣"
+ },
+ {
+  "codigo": "Cq",
+  "token": "[Cq]",
+  "componente": "允"
+ },
+ {
+  "codigo": "Cr",
+  "token": "[Cr]",
+  "componente": "夋"
+ },
+ {
+  "codigo": "Cs",
+  "token": "[Cs]",
+  "componente": "衰"
+ },
+ {
+  "codigo": "Ct",
+  "token": "[Ct]",
+  "componente": "矣"
+ },
+ {
+  "codigo": "Cu",
+  "token": "[Cu]",
+  "componente": "币"
+ },
+ {
+  "codigo": "Cv",
+  "token": "[Cv]",
+  "componente": "厶"
+ },
+ {
+  "codigo": "Cw",
+  "token": "[Cw]",
+  "componente": "甬"
+ },
+ {
+  "codigo": "Cx",
+  "token": "[Cx]",
+  "componente": "每"
+ },
+ {
+  "codigo": "Cy",
+  "token": "[Cy]",
+  "componente": "叉"
+ },
+ {
+  "codigo": "Cz",
+  "token": "[Cz]",
+  "componente": "以"
+ },
+ {
+  "codigo": "Da",
+  "token": "[Da]",
+  "componente": "左"
+ },
+ {
+  "codigo": "Db",
+  "token": "[Db]",
+  "componente": "厄"
+ },
+ {
+  "codigo": "Dc",
+  "token": "[Dc]",
+  "componente": "友"
+ },
+ {
+  "codigo": "Dd",
+  "token": "[Dd]",
+  "componente": "大"
+ },
+ {
+  "codigo": "De",
+  "token": "[De]",
+  "componente": "古"
+ },
+ {
+  "codigo": "Df",
+  "token": "[Df]",
+  "componente": "㡀"
+ },
+ {
+  "codigo": "Dg",
+  "token": "[Dg]",
+  "componente": "三"
+ },
+ {
+  "codigo": "Dh",
+  "token": "[Dh]",
+  "componente": "存"
+ },
+ {
+  "codigo": "Di",
+  "token": "[Di]",
+  "componente": "而"
+ },
+ {
+  "codigo": "Dj",
+  "token": "[Dj]",
+  "componente": "百"
+ },
+ {
+  "codigo": "Dk",
+  "token": "[Dk]",
+  "componente": "右"
+ },
+ {
+  "codigo": "Dl",
+  "token": "[Dl]",
+  "componente": "灰"
+ },
+ {
+  "codigo": "Dm",
+  "token": "[Dm]",
+  "componente": "面"
+ },
+ {
+  "codigo": "Dn",
+  "token": "[Dn]",
+  "componente": "成"
+ },
+ {
+  "codigo": "Do",
+  "token": "[Do]",
+  "componente": "石"
+ },
+ {
+  "codigo": "Dp",
+  "token": "[Dp]",
+  "componente": "丰"
+ },
+ {
+  "codigo": "Dq",
+  "token": "[Dq]",
+  "componente": "克"
+ },
+ {
+  "codigo": "Dr",
+  "token": "[Dr]",
+  "componente": "奉"
+ },
+ {
+  "codigo": "Ds",
+  "token": "[Ds]",
+  "componente": "厂"
+ },
+ {
+  "codigo": "Dt",
+  "token": "[Dt]",
+  "componente": "尤"
+ },
+ {
+  "codigo": "Du",
+  "token": "[Du]",
+  "componente": "𡗗"
+ },
+ {
+  "codigo": "Dv",
+  "token": "[Dv]",
+  "componente": "耒"
+ },
+ {
+  "codigo": "Dw",
+  "token": "[Dw]",
+  "componente": "厷"
+ },
+ {
+  "codigo": "Dx",
+  "token": "[Dx]",
+  "componente": "龙"
+ },
+ {
+  "codigo": "Dy",
+  "token": "[Dy]",
+  "componente": "太"
+ },
+ {
+  "codigo": "Dz",
+  "token": "[Dz]",
+  "componente": "在"
+ },
+ {
+  "codigo": "Ea",
+  "token": "[Ea]",
+  "componente": "殷"
+ },
+ {
+  "codigo": "Eb",
+  "token": "[Eb]",
+  "componente": "升"
+ },
+ {
+  "codigo": "Ec",
+  "token": "[Ec]",
+  "componente": "自"
+ },
+ {
+  "codigo": "Ed",
+  "token": "[Ed]",
+  "componente": "彡"
+ },
+ {
+  "codigo": "Ee",
+  "token": "[Ee]",
+  "componente": "月"
+ },
+ {
+  "codigo": "Ef",
+  "token": "[Ef]",
+  "componente": "豕"
+ },
+ {
+  "codigo": "Eg",
+  "token": "[Eg]",
+  "componente": "且"
+ },
+ {
+  "codigo": "Eh",
+  "token": "[Eh]",
+  "componente": "用"
+ },
+ {
+  "codigo": "Ei",
+  "token": "[Ei]",
+  "componente": "禹"
+ },
+ {
+  "codigo": "Ej",
+  "token": "[Ej]",
+  "componente": "夭"
+ },
+ {
+  "codigo": "Ek",
+  "token": "[Ek]",
+  "componente": "多"
+ },
+ {
+  "codigo": "El",
+  "token": "[El]",
+  "componente": "乔"
+ },
+ {
+  "codigo": "Em",
+  "token": "[Em]",
+  "componente": "爫"
+ },
+ {
+  "codigo": "En",
+  "token": "[En]",
+  "componente": "力"
+ },
+ {
+  "codigo": "Eo",
+  "token": "[Eo]",
+  "componente": "舟"
+ },
+ {
+  "codigo": "Ep",
+  "token": "[Ep]",
+  "componente": "甩"
+ },
+ {
+  "codigo": "Er",
+  "token": "[Er]",
+  "componente": "皃"
+ },
+ {
+  "codigo": "Es",
+  "token": "[Es]",
+  "componente": "丢"
+ },
+ {
+  "codigo": "Et",
+  "token": "[Et]",
+  "componente": "豸"
+ },
+ {
+  "codigo": "Eu",
+  "token": "[Eu]",
+  "componente": "𧘇"
+ },
+ {
+  "codigo": "Ev",
+  "token": "[Ev]",
+  "componente": "祭"
+ },
+ {
+  "codigo": "Ew",
+  "token": "[Ew]",
+  "componente": "办"
+ },
+ {
+  "codigo": "Ex",
+  "token": "[Ex]",
+  "componente": "县"
+ },
+ {
+  "codigo": "Ey",
+  "token": "[Ey]",
+  "componente": "㓙"
+ },
+ {
+  "codigo": "Ez",
+  "token": "[Ez]",
+  "componente": "有"
+ },
+ {
+  "codigo": "Fa",
+  "token": "[Fa]",
+  "componente": "己"
+ },
+ {
+  "codigo": "Fb",
+  "token": "[Fb]",
+  "componente": "耂"
+ },
+ {
+  "codigo": "Fd",
+  "token": "[Fd]",
+  "componente": "元"
+ },
+ {
+  "codigo": "Fe",
+  "token": "[Fe]",
+  "componente": "十"
+ },
+ {
+  "codigo": "Ff",
+  "token": "[Ff]",
+  "componente": "土"
+ },
+ {
+  "codigo": "Fg",
+  "token": "[Fg]",
+  "componente": "二"
+ },
+ {
+  "codigo": "Fh",
+  "token": "[Fh]",
+  "componente": "走"
+ },
+ {
+  "codigo": "Fi",
+  "token": "[Fi]",
+  "componente": "示"
+ },
+ {
+  "codigo": "Fj",
+  "token": "[Fj]",
+  "componente": "干"
+ },
+ {
+  "codigo": "Fk",
+  "token": "[Fk]",
+  "componente": "喜"
+ },
+ {
+  "codigo": "Fl",
+  "token": "[Fl]",
+  "componente": "𢦏"
+ },
+ {
+  "codigo": "Fm",
+  "token": "[Fm]",
+  "componente": "南"
+ },
+ {
+  "codigo": "Fn",
+  "token": "[Fn]",
+  "componente": "士"
+ },
+ {
+  "codigo": "Fo",
+  "token": "[Fo]",
+  "componente": "赤"
+ },
+ {
+  "codigo": "Fp",
+  "token": "[Fp]",
+  "componente": "寸"
+ },
+ {
+  "codigo": "Fq",
+  "token": "[Fq]",
+  "componente": "无"
+ },
+ {
+  "codigo": "Fr",
+  "token": "[Fr]",
+  "componente": "井"
+ },
+ {
+  "codigo": "Fs",
+  "token": "[Fs]",
+  "componente": "雨"
+ },
+ {
+  "codigo": "Ft",
+  "token": "[Ft]",
+  "componente": "才"
+ },
+ {
+  "codigo": "Fu",
+  "token": "[Fu]",
+  "componente": "亍"
+ },
+ {
+  "codigo": "Fv",
+  "token": "[Fv]",
+  "componente": "支"
+ },
+ {
+  "codigo": "Fw",
+  "token": "[Fw]",
+  "componente": "夫"
+ },
+ {
+  "codigo": "Fx",
+  "token": "[Fx]",
+  "componente": "云"
+ },
+ {
+  "codigo": "Fy",
+  "token": "[Fy]",
+  "componente": "未"
+ },
+ {
+  "codigo": "Fz",
+  "token": "[Fz]",
+  "componente": "地"
+ },
+ {
+  "codigo": "Ga",
+  "token": "[Ga]",
+  "componente": "开"
+ },
+ {
+  "codigo": "Gb",
+  "token": "[Gb]",
+  "componente": "丂"
+ },
+ {
+  "codigo": "Gc",
+  "token": "[Gc]",
+  "componente": "至"
+ },
+ {
+  "codigo": "Gd",
+  "token": "[Gd]",
+  "componente": "天"
+ },
+ {
+  "codigo": "Ge",
+  "token": "[Ge]",
+  "componente": "正"
+ },
+ {
+  "codigo": "Gf",
+  "token": "[Gf]",
+  "componente": "于"
+ },
+ {
+  "codigo": "Gg",
+  "token": "[Gg]",
+  "componente": "五"
+ },
+ {
+  "codigo": "Gh",
+  "token": "[Gh]",
+  "componente": "下"
+ },
+ {
+  "codigo": "Gi",
+  "token": "[Gi]",
+  "componente": "求"
+ },
+ {
+  "codigo": "Gj",
+  "token": "[Gj]",
+  "componente": "屯"
+ },
+ {
+  "codigo": "Gk",
+  "token": "[Gk]",
+  "componente": "事"
+ },
+ {
+  "codigo": "Gl",
+  "token": "[Gl]",
+  "componente": "画"
+ },
+ {
+  "codigo": "Gm",
+  "token": "[Gm]",
+  "componente": "可"
+ },
+ {
+  "codigo": "Gn",
+  "token": "[Gn]",
+  "componente": "与"
+ },
+ {
+  "codigo": "Go",
+  "token": "[Go]",
+  "componente": "来"
+ },
+ {
+  "codigo": "Gp",
+  "token": "[Gp]",
+  "componente": "王"
+ },
+ {
+  "codigo": "Gq",
+  "token": "[Gq]",
+  "componente": "万"
+ },
+ {
+  "codigo": "Gr",
+  "token": "[Gr]",
+  "componente": "丙"
+ },
+ {
+  "codigo": "Gs",
+  "token": "[Gs]",
+  "componente": "末"
+ },
+ {
+  "codigo": "Gt",
+  "token": "[Gt]",
+  "componente": "龶"
+ },
+ {
+  "codigo": "Gu",
+  "token": "[Gu]",
+  "componente": "平"
+ },
+ {
+  "codigo": "Gv",
+  "token": "[Gv]",
+  "componente": "聿"
+ },
+ {
+  "codigo": "Gw",
+  "token": "[Gw]",
+  "componente": "歹"
+ },
+ {
+  "codigo": "Gx",
+  "token": "[Gx]",
+  "componente": "互"
+ },
+ {
+  "codigo": "Gy",
+  "token": "[Gy]",
+  "componente": "玉"
+ },
+ {
+  "codigo": "Gz",
+  "token": "[Gz]",
+  "componente": "一"
+ },
+ {
+  "codigo": "Ha",
+  "token": "[Ha]",
+  "componente": "虍"
+ },
+ {
+  "codigo": "Hb",
+  "token": "[Hb]",
+  "componente": "严"
+ },
+ {
+  "codigo": "Hc",
+  "token": "[Hc]",
+  "componente": "皮"
+ },
+ {
+  "codigo": "Hd",
+  "token": "[Hd]",
+  "componente": "非"
+ },
+ {
+  "codigo": "He",
+  "token": "[He]",
+  "componente": "步"
+ },
+ {
+  "codigo": "Hf",
+  "token": "[Hf]",
+  "componente": "目"
+ },
+ {
+  "codigo": "Hg",
+  "token": "[Hg]",
+  "componente": "上"
+ },
+ {
+  "codigo": "Hh",
+  "token": "[Hh]",
+  "componente": "止"
+ },
+ {
+  "codigo": "Hi",
+  "token": "[Hi]",
+  "componente": "卪"
+ },
+ {
+  "codigo": "Hj",
+  "token": "[Hj]",
+  "componente": "丨"
+ },
+ {
+  "codigo": "Hk",
+  "token": "[Hk]",
+  "componente": "占"
+ },
+ {
+  "codigo": "Hl",
+  "token": "[Hl]",
+  "componente": "卡"
+ },
+ {
+  "codigo": "Hm",
+  "token": "[Hm]",
+  "componente": "贞"
+ },
+ {
+  "codigo": "Hn",
+  "token": "[Hn]",
+  "componente": "卢"
+ },
+ {
+  "codigo": "Ho",
+  "token": "[Ho]",
+  "componente": "齿"
+ },
+ {
+  "codigo": "Hp",
+  "token": "[Hp]",
+  "componente": "甫"
+ },
+ {
+  "codigo": "Hq",
+  "token": "[Hq]",
+  "componente": "飠"
+ },
+ {
+  "codigo": "Hr",
+  "token": "[Hr]",
+  "componente": "𠂢"
+ },
+ {
+  "codigo": "Hs",
+  "token": "[Hs]",
+  "componente": "重"
+ },
+ {
+  "codigo": "Ht",
+  "token": "[Ht]",
+  "componente": "垂"
+ },
+ {
+  "codigo": "Hv",
+  "token": "[Hv]",
+  "componente": "瓦"
+ },
+ {
+  "codigo": "Hw",
+  "token": "[Hw]",
+  "componente": "具"
+ },
+ {
+  "codigo": "Hx",
+  "token": "[Hx]",
+  "componente": "此"
+ },
+ {
+  "codigo": "Hy",
+  "token": "[Hy]",
+  "componente": "玄"
+ },
+ {
+  "codigo": "Hz",
+  "token": "[Hz]",
+  "componente": "卜"
+ },
+ {
+  "codigo": "Ib",
+  "token": "[Ib]",
+  "componente": "屰"
+ },
+ {
+  "codigo": "Ic",
+  "token": "[Ic]",
+  "componente": "觉"
+ },
+ {
+  "codigo": "Id",
+  "token": "[Id]",
+  "componente": "尖"
+ },
+ {
+  "codigo": "Ie",
+  "token": "[Ie]",
+  "componente": "肖"
+ },
+ {
+  "codigo": "If",
+  "token": "[If]",
+  "componente": "氵"
+ },
+ {
+  "codigo": "Ig",
+  "token": "[Ig]",
+  "componente": "光"
+ },
+ {
+  "codigo": "Ih",
+  "token": "[Ih]",
+  "componente": "小"
+ },
+ {
+  "codigo": "Ii",
+  "token": "[Ii]",
+  "componente": "举"
+ },
+ {
+  "codigo": "Ij",
+  "token": "[Ij]",
+  "componente": "尗"
+ },
+ {
+  "codigo": "Ik",
+  "token": "[Ik]",
+  "componente": "卓"
+ },
+ {
+  "codigo": "Il",
+  "token": "[Il]",
+  "componente": "水"
+ },
+ {
+  "codigo": "Im",
+  "token": "[Im]",
+  "componente": "尚"
+ },
+ {
+  "codigo": "In",
+  "token": "[In]",
+  "componente": "𠂔"
+ },
+ {
+  "codigo": "Io",
+  "token": "[Io]",
+  "componente": "㒸"
+ },
+ {
+  "codigo": "Ip",
+  "token": "[Ip]",
+  "componente": "学"
+ },
+ {
+  "codigo": "Iq",
+  "token": "[Iq]",
+  "componente": "兆"
+ },
+ {
+  "codigo": "Ir",
+  "token": "[Ir]",
+  "componente": "兜"
+ },
+ {
+  "codigo": "It",
+  "token": "[It]",
+  "componente": "少"
+ },
+ {
+  "codigo": "Iu",
+  "token": "[Iu]",
+  "componente": "卒"
+ },
+ {
+  "codigo": "Iv",
+  "token": "[Iv]",
+  "componente": "夂"
+ },
+ {
+  "codigo": "Iw",
+  "token": "[Iw]",
+  "componente": "兴"
+ },
+ {
+  "codigo": "Ix",
+  "token": "[Ix]",
+  "componente": "脊"
+ },
+ {
+  "codigo": "Iy",
+  "token": "[Iy]",
+  "componente": "曾"
+ },
+ {
+  "codigo": "Iz",
+  "token": "[Iz]",
+  "componente": "不"
+ },
+ {
+  "codigo": "Ja",
+  "token": "[Ja]",
+  "componente": "暴"
+ },
+ {
+  "codigo": "Jb",
+  "token": "[Jb]",
+  "componente": "复"
+ },
+ {
+  "codigo": "Jc",
+  "token": "[Jc]",
+  "componente": "柬"
+ },
+ {
+  "codigo": "Jd",
+  "token": "[Jd]",
+  "componente": "曷"
+ },
+ {
+  "codigo": "Je",
+  "token": "[Je]",
+  "componente": "刂"
+ },
+ {
+  "codigo": "Jf",
+  "token": "[Jf]",
+  "componente": "旦"
+ },
+ {
+  "codigo": "Jg",
+  "token": "[Jg]",
+  "componente": "曰"
+ },
+ {
+  "codigo": "Jh",
+  "token": "[Jh]",
+  "componente": "申"
+ },
+ {
+  "codigo": "Ji",
+  "token": "[Ji]",
+  "componente": "卖"
+ },
+ {
+  "codigo": "Jj",
+  "token": "[Jj]",
+  "componente": "日"
+ },
+ {
+  "codigo": "Jk",
+  "token": "[Jk]",
+  "componente": "虫"
+ },
+ {
+  "codigo": "Jl",
+  "token": "[Jl]",
+  "componente": "〢"
+ },
+ {
+  "codigo": "Jm",
+  "token": "[Jm]",
+  "componente": "禺"
+ },
+ {
+  "codigo": "Jn",
+  "token": "[Jn]",
+  "componente": "电"
+ },
+ {
+  "codigo": "Jo",
+  "token": "[Jo]",
+  "componente": "曼"
+ },
+ {
+  "codigo": "Jp",
+  "token": "[Jp]",
+  "componente": "幸"
+ },
+ {
+  "codigo": "Jq",
+  "token": "[Jq]",
+  "componente": "甚"
+ },
+ {
+  "codigo": "Jr",
+  "token": "[Jr]",
+  "componente": "皇"
+ },
+ {
+  "codigo": "Js",
+  "token": "[Js]",
+  "componente": "里"
+ },
+ {
+  "codigo": "Jt",
+  "token": "[Jt]",
+  "componente": "乍"
+ },
+ {
+  "codigo": "Ju",
+  "token": "[Ju]",
+  "componente": "〢𠂉、"
+ },
+ {
+  "codigo": "Jv",
+  "token": "[Jv]",
+  "componente": "〢又"
+ },
+ {
+  "codigo": "Jw",
+  "token": "[Jw]",
+  "componente": "合"
+ },
+ {
+  "codigo": "Jx",
+  "token": "[Jx]",
+  "componente": "武"
+ },
+ {
+  "codigo": "Jy",
+  "token": "[Jy]",
+  "componente": "吏"
+ },
+ {
+  "codigo": "Jz",
+  "token": "[Jz]",
+  "componente": "是"
+ },
+ {
+  "codigo": "Ka",
+  "token": "[Ka]",
+  "componente": "鬲"
+ },
+ {
+  "codigo": "Kb",
+  "token": "[Kb]",
+  "componente": "史"
+ },
+ {
+  "codigo": "Kc",
+  "token": "[Kc]",
+  "componente": "哀"
+ },
+ {
+  "codigo": "Kd",
+  "token": "[Kd]",
+  "componente": "川"
+ },
+ {
+  "codigo": "Ke",
+  "token": "[Ke]",
+  "componente": "另"
+ },
+ {
+  "codigo": "Kf",
+  "token": "[Kf]",
+  "componente": "口"
+ },
+ {
+  "codigo": "Kg",
+  "token": "[Kg]",
+  "componente": "号"
+ },
+ {
+  "codigo": "Kh",
+  "token": "[Kh]",
+  "componente": "亭"
+ },
+ {
+  "codigo": "Ki",
+  "token": "[Ki]",
+  "componente": "串"
+ },
+ {
+  "codigo": "Kj",
+  "token": "[Kj]",
+  "componente": "贵"
+ },
+ {
+  "codigo": "Kk",
+  "token": "[Kk]",
+  "componente": "吕"
+ },
+ {
+  "codigo": "Kl",
+  "token": "[Kl]",
+  "componente": "𧾷"
+ },
+ {
+  "codigo": "Km",
+  "token": "[Km]",
+  "componente": "员"
+ },
+ {
+  "codigo": "Kn",
+  "token": "[Kn]",
+  "componente": "ㄐ"
+ },
+ {
+  "codigo": "Kq",
+  "token": "[Kq]",
+  "componente": "兄"
+ },
+ {
+  "codigo": "Kr",
+  "token": "[Kr]",
+  "componente": "呙"
+ },
+ {
+  "codigo": "Ks",
+  "token": "[Ks]",
+  "componente": "亮"
+ },
+ {
+  "codigo": "Kt",
+  "token": "[Kt]",
+  "componente": "乞"
+ },
+ {
+  "codigo": "Ku",
+  "token": "[Ku]",
+  "componente": "喿"
+ },
+ {
+  "codigo": "Kv",
+  "token": "[Kv]",
+  "componente": "足"
+ },
+ {
+  "codigo": "Kw",
+  "token": "[Kw]",
+  "componente": "只"
+ },
+ {
+  "codigo": "Kx",
+  "token": "[Kx]",
+  "componente": "肙"
+ },
+ {
+  "codigo": "Ky",
+  "token": "[Ky]",
+  "componente": "交"
+ },
+ {
+  "codigo": "Kz",
+  "token": "[Kz]",
+  "componente": "中"
+ },
+ {
+  "codigo": "La",
+  "token": "[La]",
+  "componente": "囗"
+ },
+ {
+  "codigo": "Lb",
+  "token": "[Lb]",
+  "componente": "丽"
+ },
+ {
+  "codigo": "Lc",
+  "token": "[Lc]",
+  "componente": "亐"
+ },
+ {
+  "codigo": "Ld",
+  "token": "[Ld]",
+  "componente": "直"
+ },
+ {
+  "codigo": "Le",
+  "token": "[Le]",
+  "componente": "毒"
+ },
+ {
+  "codigo": "Lf",
+  "token": "[Lf]",
+  "componente": "黑"
+ },
+ {
+  "codigo": "Lg",
+  "token": "[Lg]",
+  "componente": "车"
+ },
+ {
+  "codigo": "Lg↑",
+  "token": "[Lg↑]",
+  "componente": "車"
+ },
+ {
+  "codigo": "Lh",
+  "token": "[Lh]",
+  "componente": "四"
+ },
+ {
+  "codigo": "Li",
+  "token": "[Li]",
+  "componente": "⺍"
+ },
+ {
+  "codigo": "Lj",
+  "token": "[Lj]",
+  "componente": "亏"
+ },
+ {
+  "codigo": "Lk",
+  "token": "[Lk]",
+  "componente": "罒"
+ },
+ {
+  "codigo": "Ll",
+  "token": "[Ll]",
+  "componente": "田"
+ },
+ {
+  "codigo": "Lm",
+  "token": "[Lm]",
+  "componente": "丐"
+ },
+ {
+  "codigo": "Ln",
+  "token": "[Ln]",
+  "componente": "皿"
+ },
+ {
+  "codigo": "Lo",
+  "token": "[Lo]",
+  "componente": "韦"
+ },
+ {
+  "codigo": "Lp",
+  "token": "[Lp]",
+  "componente": "带"
+ },
+ {
+  "codigo": "Lq",
+  "token": "[Lq]",
+  "componente": "燕"
+ },
+ {
+  "codigo": "Lr",
+  "token": "[Lr]",
+  "componente": "束"
+ },
+ {
+  "codigo": "Ls",
+  "token": "[Ls]",
+  "componente": "专"
+ },
+ {
+  "codigo": "Lt",
+  "token": "[Lt]",
+  "componente": "冬"
+ },
+ {
+  "codigo": "Lu",
+  "token": "[Lu]",
+  "componente": "⺌"
+ },
+ {
+  "codigo": "Lv",
+  "token": "[Lv]",
+  "componente": "两"
+ },
+ {
+  "codigo": "Lw",
+  "token": "[Lw]",
+  "componente": "龹"
+ },
+ {
+  "codigo": "Ly",
+  "token": "[Ly]",
+  "componente": "甲"
+ },
+ {
+  "codigo": "Lz",
+  "token": "[Lz]",
+  "componente": "国"
+ },
+ {
+  "codigo": "Ma",
+  "token": "[Ma]",
+  "componente": "曲"
+ },
+ {
+  "codigo": "Mb",
+  "token": "[Mb]",
+  "componente": "丈"
+ },
+ {
+  "codigo": "Mc",
+  "token": "[Mc]",
+  "componente": "镸"
+ },
+ {
+  "codigo": "Md",
+  "token": "[Md]",
+  "componente": "央"
+ },
+ {
+  "codigo": "Me",
+  "token": "[Me]",
+  "componente": "骨"
+ },
+ {
+  "codigo": "Mf",
+  "token": "[Mf]",
+  "componente": "周"
+ },
+ {
+  "codigo": "Mg",
+  "token": "[Mg]",
+  "componente": "夹"
+ },
+ {
+  "codigo": "Mh",
+  "token": "[Mh]",
+  "componente": "由"
+ },
+ {
+  "codigo": "Mi",
+  "token": "[Mi]",
+  "componente": "巾"
+ },
+ {
+  "codigo": "Mj",
+  "token": "[Mj]",
+  "componente": "贝"
+ },
+ {
+  "codigo": "Mj↑",
+  "token": "[Mj↑]",
+  "componente": "貝"
+ },
+ {
+  "codigo": "Mk",
+  "token": "[Mk]",
+  "componente": "册"
+ },
+ {
+  "codigo": "Ml",
+  "token": "[Ml]",
+  "componente": "冂"
+ },
+ {
+  "codigo": "Mm",
+  "token": "[Mm]",
+  "componente": "山"
+ },
+ {
+  "codigo": "Mn",
+  "token": "[Mn]",
+  "componente": "布"
+ },
+ {
+  "codigo": "Mo",
+  "token": "[Mo]",
+  "componente": "肉"
+ },
+ {
+  "codigo": "Mp",
+  "token": "[Mp]",
+  "componente": "典"
+ },
+ {
+  "codigo": "Mq",
+  "token": "[Mq]",
+  "componente": "见"
+ },
+ {
+  "codigo": "Mq↑",
+  "token": "[Mq↑]",
+  "componente": "見"
+ },
+ {
+  "codigo": "Mr",
+  "token": "[Mr]",
+  "componente": "冈"
+ },
+ {
+  "codigo": "Ms",
+  "token": "[Ms]",
+  "componente": "臿"
+ },
+ {
+  "codigo": "Mt",
+  "token": "[Mt]",
+  "componente": "几"
+ },
+ {
+  "codigo": "Mu",
+  "token": "[Mu]",
+  "componente": "凡"
+ },
+ {
+  "codigo": "Mv",
+  "token": "[Mv]",
+  "componente": "殳"
+ },
+ {
+  "codigo": "Mw",
+  "token": "[Mw]",
+  "componente": "内"
+ },
+ {
+  "codigo": "Mx",
+  "token": "[Mx]",
+  "componente": "幽"
+ },
+ {
+  "codigo": "My",
+  "token": "[My]",
+  "componente": "丹"
+ },
+ {
+  "codigo": "Mz",
+  "token": "[Mz]",
+  "componente": "同"
+ },
+ {
+  "codigo": "Na",
+  "token": "[Na]",
+  "componente": "展"
+ },
+ {
+  "codigo": "Nb",
+  "token": "[Nb]",
+  "componente": "丩"
+ },
+ {
+  "codigo": "Nc",
+  "token": "[Nc]",
+  "componente": "已"
+ },
+ {
+  "codigo": "Nd",
+  "token": "[Nd]",
+  "componente": "尸"
+ },
+ {
+  "codigo": "Ne",
+  "token": "[Ne]",
+  "componente": "书"
+ },
+ {
+  "codigo": "Nf",
+  "token": "[Nf]",
+  "componente": "眉"
+ },
+ {
+  "codigo": "Ng",
+  "token": "[Ng]",
+  "componente": "冄"
+ },
+ {
+  "codigo": "Nh",
+  "token": "[Nh]",
+  "componente": "㠯"
+ },
+ {
+  "codigo": "Ni",
+  "token": "[Ni]",
+  "componente": "习"
+ },
+ {
+  "codigo": "Nj",
+  "token": "[Nj]",
+  "componente": "忄"
+ },
+ {
+  "codigo": "Nk",
+  "token": "[Nk]",
+  "componente": "丑"
+ },
+ {
+  "codigo": "Nl",
+  "token": "[Nl]",
+  "componente": "刁"
+ },
+ {
+  "codigo": "Nm",
+  "token": "[Nm]",
+  "componente": "爿"
+ },
+ {
+  "codigo": "Nn",
+  "token": "[Nn]",
+  "componente": "𠃌"
+ },
+ {
+  "codigo": "No",
+  "token": "[No]",
+  "componente": "买"
+ },
+ {
+  "codigo": "Np",
+  "token": "[Np]",
+  "componente": "乙"
+ },
+ {
+  "codigo": "Nq",
+  "token": "[Nq]",
+  "componente": "司"
+ },
+ {
+  "codigo": "Nr",
+  "token": "[Nr]",
+  "componente": "尺"
+ },
+ {
+  "codigo": "Ns",
+  "token": "[Ns]",
+  "componente": "疋"
+ },
+ {
+  "codigo": "Nt",
+  "token": "[Nt]",
+  "componente": "必"
+ },
+ {
+  "codigo": "Nu",
+  "token": "[Nu]",
+  "componente": "飞"
+ },
+ {
+  "codigo": "Nv",
+  "token": "[Nv]",
+  "componente": "乚"
+ },
+ {
+  "codigo": "Nw",
+  "token": "[Nw]",
+  "componente": "夬"
+ },
+ {
+  "codigo": "Nx",
+  "token": "[Nx]",
+  "componente": "卂"
+ },
+ {
+  "codigo": "Ny",
+  "token": "[Ny]",
+  "componente": "心"
+ },
+ {
+  "codigo": "Nz",
+  "token": "[Nz]",
+  "componente": "民"
+ },
+ {
+  "codigo": "Oa",
+  "token": "[Oa]",
+  "componente": "度"
+ },
+ {
+  "codigo": "Ob",
+  "token": "[Ob]",
+  "componente": "毫"
+ },
+ {
+  "codigo": "Oc",
+  "token": "[Oc]",
+  "componente": "享"
+ },
+ {
+  "codigo": "Od",
+  "token": "[Od]",
+  "componente": "类"
+ },
+ {
+  "codigo": "Oe",
+  "token": "[Oe]",
+  "componente": "米"
+ },
+ {
+  "codigo": "Of",
+  "token": "[Of]",
+  "componente": "兽"
+ },
+ {
+  "codigo": "Og",
+  "token": "[Og]",
+  "componente": "业"
+ },
+ {
+  "codigo": "Oh",
+  "token": "[Oh]",
+  "componente": "尧"
+ },
+ {
+  "codigo": "Oi",
+  "token": "[Oi]",
+  "componente": "应"
+ },
+ {
+  "codigo": "Oj",
+  "token": "[Oj]",
+  "componente": "咸"
+ },
+ {
+  "codigo": "Ok",
+  "token": "[Ok]",
+  "componente": "先"
+ },
+ {
+  "codigo": "Ol",
+  "token": "[Ol]",
+  "componente": "矦"
+ },
+ {
+  "codigo": "Om",
+  "token": "[Om]",
+  "componente": "盾"
+ },
+ {
+  "codigo": "On",
+  "token": "[On]",
+  "componente": "断"
+ },
+ {
+  "codigo": "Oo",
+  "token": "[Oo]",
+  "componente": "火"
+ },
+ {
+  "codigo": "Op",
+  "token": "[Op]",
+  "componente": "釒"
+ },
+ {
+  "codigo": "Oq",
+  "token": "[Oq]",
+  "componente": "卯"
+ },
+ {
+  "codigo": "Or",
+  "token": "[Or]",
+  "componente": "彖"
+ },
+ {
+  "codigo": "Os",
+  "token": "[Os]",
+  "componente": "酋"
+ },
+ {
+  "codigo": "Ot",
+  "token": "[Ot]",
+  "componente": "𣦼"
+ },
+ {
+  "codigo": "Ou",
+  "token": "[Ou]",
+  "componente": "叀"
+ },
+ {
+  "codigo": "Ov",
+  "token": "[Ov]",
+  "componente": "乖"
+ },
+ {
+  "codigo": "Ow",
+  "token": "[Ow]",
+  "componente": "拜"
+ },
+ {
+  "codigo": "Ox",
+  "token": "[Ox]",
+  "componente": "夊"
+ },
+ {
+  "codigo": "Oy",
+  "token": "[Oy]",
+  "componente": "灬"
+ },
+ {
+  "codigo": "Oz",
+  "token": "[Oz]",
+  "componente": "为"
+ },
+ {
+  "codigo": "Pa",
+  "token": "[Pa]",
+  "componente": "宽"
+ },
+ {
+  "codigo": "Pb",
+  "token": "[Pb]",
+  "componente": "廴"
+ },
+ {
+  "codigo": "Pc",
+  "token": "[Pc]",
+  "componente": "爱"
+ },
+ {
+  "codigo": "Pd",
+  "token": "[Pd]",
+  "componente": "害"
+ },
+ {
+  "codigo": "Pe",
+  "token": "[Pe]",
+  "componente": "农"
+ },
+ {
+  "codigo": "Pf",
+  "token": "[Pf]",
+  "componente": "宀"
+ },
+ {
+  "codigo": "Pg",
+  "token": "[Pg]",
+  "componente": "定"
+ },
+ {
+  "codigo": "Ph",
+  "token": "[Ph]",
+  "componente": "真"
+ },
+ {
+  "codigo": "Pi",
+  "token": "[Pi]",
+  "componente": "辶"
+ },
+ {
+  "codigo": "Pj",
+  "token": "[Pj]",
+  "componente": "㝉"
+ },
+ {
+  "codigo": "Pk",
+  "token": "[Pk]",
+  "componente": "哥"
+ },
+ {
+  "codigo": "Pl",
+  "token": "[Pl]",
+  "componente": "冖"
+ },
+ {
+  "codigo": "Pm",
+  "token": "[Pm]",
+  "componente": "离"
+ },
+ {
+  "codigo": "Pn",
+  "token": "[Pn]",
+  "componente": "乏"
+ },
+ {
+  "codigo": "Po",
+  "token": "[Po]",
+  "componente": "益"
+ },
+ {
+  "codigo": "Pp",
+  "token": "[Pp]",
+  "componente": "之"
+ },
+ {
+  "codigo": "Pq",
+  "token": "[Pq]",
+  "componente": "兔"
+ },
+ {
+  "codigo": "Pr",
+  "token": "[Pr]",
+  "componente": "罙"
+ },
+ {
+  "codigo": "Ps",
+  "token": "[Ps]",
+  "componente": "臧"
+ },
+ {
+  "codigo": "Pt",
+  "token": "[Pt]",
+  "componente": "鱼"
+ },
+ {
+  "codigo": "Pu",
+  "token": "[Pu]",
+  "componente": "衤"
+ },
+ {
+  "codigo": "Pv",
+  "token": "[Pv]",
+  "componente": "熏"
+ },
+ {
+  "codigo": "Pw",
+  "token": "[Pw]",
+  "componente": "穴"
+ },
+ {
+  "codigo": "Px",
+  "token": "[Px]",
+  "componente": "臽"
+ },
+ {
+  "codigo": "Py",
+  "token": "[Py]",
+  "componente": "礻"
+ },
+ {
+  "codigo": "Pz",
+  "token": "[Pz]",
+  "componente": "这"
+ },
+ {
+  "codigo": "Qa",
+  "token": "[Qa]",
+  "componente": "金"
+ },
+ {
+  "codigo": "Qb",
+  "token": "[Qb]",
+  "componente": "刍"
+ },
+ {
+  "codigo": "Qc",
+  "token": "[Qc]",
+  "componente": "色"
+ },
+ {
+  "codigo": "Qd",
+  "token": "[Qd]",
+  "componente": "印"
+ },
+ {
+  "codigo": "Qe",
+  "token": "[Qe]",
+  "componente": "饣"
+ },
+ {
+  "codigo": "Qf",
+  "token": "[Qf]",
+  "componente": "钅"
+ },
+ {
+  "codigo": "Qf↑",
+  "token": "[Qf↑]",
+  "componente": "釒"
+ },
+ {
+  "codigo": "Qg",
+  "token": "[Qg]",
+  "componente": "卬"
+ },
+ {
+  "codigo": "Qh",
+  "token": "[Qh]",
+  "componente": "氏"
+ },
+ {
+  "codigo": "Qi",
+  "token": "[Qi]",
+  "componente": "象"
+ },
+ {
+  "codigo": "Qj",
+  "token": "[Qj]",
+  "componente": "角"
+ },
+ {
+  "codigo": "Qk",
+  "token": "[Qk]",
+  "componente": "匆"
+ },
+ {
+  "codigo": "Ql",
+  "token": "[Ql]",
+  "componente": "鸟"
+ },
+ {
+  "codigo": "Ql↑",
+  "token": "[Ql↑]",
+  "componente": "鳥"
+ },
+ {
+  "codigo": "Qm",
+  "token": "[Qm]",
+  "componente": "乌"
+ },
+ {
+  "codigo": "Qn",
+  "token": "[Qn]",
+  "componente": "反"
+ },
+ {
+  "codigo": "Qo",
+  "token": "[Qo]",
+  "componente": "夕丶"
+ },
+ {
+  "codigo": "Qp",
+  "token": "[Qp]",
+  "componente": "龟"
+ },
+ {
+  "codigo": "Qq",
+  "token": "[Qq]",
+  "componente": "夕"
+ },
+ {
+  "codigo": "Qr",
+  "token": "[Qr]",
+  "componente": "勹"
+ },
+ {
+  "codigo": "Qs",
+  "token": "[Qs]",
+  "componente": "尔"
+ },
+ {
+  "codigo": "Qt",
+  "token": "[Qt]",
+  "componente": "犭"
+ },
+ {
+  "codigo": "Qu",
+  "token": "[Qu]",
+  "componente": "卵"
+ },
+ {
+  "codigo": "Qv",
+  "token": "[Qv]",
+  "componente": "争"
+ },
+ {
+  "codigo": "Qw",
+  "token": "[Qw]",
+  "componente": "欠"
+ },
+ {
+  "codigo": "Qx",
+  "token": "[Qx]",
+  "componente": "儿"
+ },
+ {
+  "codigo": "Qy",
+  "token": "[Qy]",
+  "componente": "久"
+ },
+ {
+  "codigo": "Qz",
+  "token": "[Qz]",
+  "componente": "我"
+ },
+ {
+  "codigo": "Ra",
+  "token": "[Ra]",
+  "componente": "兵"
+ },
+ {
+  "codigo": "Rc",
+  "token": "[Rc]",
+  "componente": "瓜"
+ },
+ {
+  "codigo": "Rd",
+  "token": "[Rd]",
+  "componente": "辰"
+ },
+ {
+  "codigo": "Re",
+  "token": "[Re]",
+  "componente": "缶"
+ },
+ {
+  "codigo": "Rf",
+  "token": "[Rf]",
+  "componente": "质"
+ },
+ {
+  "codigo": "Rg",
+  "token": "[Rg]",
+  "componente": "后"
+ },
+ {
+  "codigo": "Rh",
+  "token": "[Rh]",
+  "componente": "年"
+ },
+ {
+  "codigo": "Ri",
+  "token": "[Ri]",
+  "componente": "朱"
+ },
+ {
+  "codigo": "Rj",
+  "token": "[Rj]",
+  "componente": "龵"
+ },
+ {
+  "codigo": "Rk",
+  "token": "[Rk]",
+  "componente": "丘"
+ },
+ {
+  "codigo": "Rl",
+  "token": "[Rl]",
+  "componente": "牛"
+ },
+ {
+  "codigo": "Rn",
+  "token": "[Rn]",
+  "componente": "气"
+ },
+ {
+  "codigo": "Ro",
+  "token": "[Ro]",
+  "componente": "卑"
+ },
+ {
+  "codigo": "Rp",
+  "token": "[Rp]",
+  "componente": "鬼"
+ },
+ {
+  "codigo": "Rq",
+  "token": "[Rq]",
+  "componente": "奂"
+ },
+ {
+  "codigo": "Rr",
+  "token": "[Rr]",
+  "componente": "乂"
+ },
+ {
+  "codigo": "Rs",
+  "token": "[Rs]",
+  "componente": "扌"
+ },
+ {
+  "codigo": "Rt",
+  "token": "[Rt]",
+  "componente": "手"
+ },
+ {
+  "codigo": "Ru",
+  "token": "[Ru]",
+  "componente": "斥"
+ },
+ {
+  "codigo": "Rv",
+  "token": "[Rv]",
+  "componente": "舞"
+ },
+ {
+  "codigo": "Rw",
+  "token": "[Rw]",
+  "componente": "失"
+ },
+ {
+  "codigo": "Rx",
+  "token": "[Rx]",
+  "componente": "爪"
+ },
+ {
+  "codigo": "Ry",
+  "token": "[Ry]",
+  "componente": "户"
+ },
+ {
+  "codigo": "Rz",
+  "token": "[Rz]",
+  "componente": "的"
+ },
+ {
+  "codigo": "Sa",
+  "token": "[Sa]",
+  "componente": "莫"
+ },
+ {
+  "codigo": "Sb",
+  "token": "[Sb]",
+  "componente": "卉"
+ },
+ {
+  "codigo": "Sc",
+  "token": "[Sc]",
+  "componente": "亚"
+ },
+ {
+  "codigo": "Sd",
+  "token": "[Sd]",
+  "componente": "丁"
+ },
+ {
+  "codigo": "Se",
+  "token": "[Se]",
+  "componente": "西"
+ },
+ {
+  "codigo": "Sf",
+  "token": "[Sf]",
+  "componente": "票"
+ },
+ {
+  "codigo": "Sg",
+  "token": "[Sg]",
+  "componente": "本"
+ },
+ {
+  "codigo": "Sh",
+  "token": "[Sh]",
+  "componente": "页"
+ },
+ {
+  "codigo": "Si",
+  "token": "[Si]",
+  "componente": "当"
+ },
+ {
+  "codigo": "Sj",
+  "token": "[Sj]",
+  "componente": "犬"
+ },
+ {
+  "codigo": "Sk",
+  "token": "[Sk]",
+  "componente": "看"
+ },
+ {
+  "codigo": "Sl",
+  "token": "[Sl]",
+  "componente": "酉"
+ },
+ {
+  "codigo": "Sm",
+  "token": "[Sm]",
+  "componente": "覀"
+ },
+ {
+  "codigo": "Sn",
+  "token": "[Sn]",
+  "componente": "易"
+ },
+ {
+  "codigo": "So",
+  "token": "[So]",
+  "componente": "朿"
+ },
+ {
+  "codigo": "Sp",
+  "token": "[Sp]",
+  "componente": "冘"
+ },
+ {
+  "codigo": "Sr",
+  "token": "[Sr]",
+  "componente": "斤"
+ },
+ {
+  "codigo": "Ss",
+  "token": "[Ss]",
+  "componente": "木"
+ },
+ {
+  "codigo": "St",
+  "token": "[St]",
+  "componente": "更"
+ },
+ {
+  "codigo": "Su",
+  "token": "[Su]",
+  "componente": "戊"
+ },
+ {
+  "codigo": "Sv",
+  "token": "[Sv]",
+  "componente": "㓞"
+ },
+ {
+  "codigo": "Sw",
+  "token": "[Sw]",
+  "componente": "枣"
+ },
+ {
+  "codigo": "Sx",
+  "token": "[Sx]",
+  "componente": "皆"
+ },
+ {
+  "codigo": "Sy",
+  "token": "[Sy]",
+  "componente": "术"
+ },
+ {
+  "codigo": "Sz",
+  "token": "[Sz]",
+  "componente": "要"
+ },
+ {
+  "codigo": "Ta",
+  "token": "[Ta]",
+  "componente": "长"
+ },
+ {
+  "codigo": "Tb",
+  "token": "[Tb]",
+  "componente": "身"
+ },
+ {
+  "codigo": "Tc",
+  "token": "[Tc]",
+  "componente": "囱"
+ },
+ {
+  "codigo": "Td",
+  "token": "[Td]",
+  "componente": "矢"
+ },
+ {
+  "codigo": "Te",
+  "token": "[Te]",
+  "componente": "千"
+ },
+ {
+  "codigo": "Tf",
+  "token": "[Tf]",
+  "componente": "血"
+ },
+ {
+  "codigo": "Tg",
+  "token": "[Tg]",
+  "componente": "生"
+ },
+ {
+  "codigo": "Th",
+  "token": "[Th]",
+  "componente": "舌"
+ },
+ {
+  "codigo": "Ti",
+  "token": "[Ti]",
+  "componente": "禾"
+ },
+ {
+  "codigo": "Tj",
+  "token": "[Tj]",
+  "componente": "彳"
+ },
+ {
+  "codigo": "Tk",
+  "token": "[Tk]",
+  "componente": "壬"
+ },
+ {
+  "codigo": "Tl",
+  "token": "[Tl]",
+  "componente": "片"
+ },
+ {
+  "codigo": "Tm",
+  "token": "[Tm]",
+  "componente": "丿冂"
+ },
+ {
+  "codigo": "Tn",
+  "token": "[Tn]",
+  "componente": "乐"
+ },
+ {
+  "codigo": "To",
+  "token": "[To]",
+  "componente": "攵"
+ },
+ {
+  "codigo": "Tp",
+  "token": "[Tp]",
+  "componente": "竹"
+ },
+ {
+  "codigo": "Tp↓",
+  "token": "[Tp↓]",
+  "componente": "⺮"
+ },
+ {
+  "codigo": "Tq",
+  "token": "[Tq]",
+  "componente": "勿"
+ },
+ {
+  "codigo": "Tr",
+  "token": "[Tr]",
+  "componente": "丿"
+ },
+ {
+  "codigo": "Ts",
+  "token": "[Ts]",
+  "componente": "乎"
+ },
+ {
+  "codigo": "Tt",
+  "token": "[Tt]",
+  "componente": "毛"
+ },
+ {
+  "codigo": "Tu",
+  "token": "[Tu]",
+  "componente": "秉"
+ },
+ {
+  "codigo": "Tv",
+  "token": "[Tv]",
+  "componente": "牜"
+ },
+ {
+  "codigo": "Tw",
+  "token": "[Tw]",
+  "componente": "夅"
+ },
+ {
+  "codigo": "Tx",
+  "token": "[Tx]",
+  "componente": "午"
+ },
+ {
+  "codigo": "Ty",
+  "token": "[Ty]",
+  "componente": "入"
+ },
+ {
+  "codigo": "Tz",
+  "token": "[Tz]",
+  "componente": "⺮"
+ },
+ {
+  "codigo": "Ua",
+  "token": "[Ua]",
+  "componente": "并"
+ },
+ {
+  "codigo": "Ub",
+  "token": "[Ub]",
+  "componente": "丬"
+ },
+ {
+  "codigo": "Uc",
+  "token": "[Uc]",
+  "componente": "疒"
+ },
+ {
+  "codigo": "Ud",
+  "token": "[Ud]",
+  "componente": "头"
+ },
+ {
+  "codigo": "Ue",
+  "token": "[Ue]",
+  "componente": "前"
+ },
+ {
+  "codigo": "Uf",
+  "token": "[Uf]",
+  "componente": "斗"
+ },
+ {
+  "codigo": "Ug",
+  "token": "[Ug]",
+  "componente": "羊"
+ },
+ {
+  "codigo": "Uh",
+  "token": "[Uh]",
+  "componente": "㐬"
+ },
+ {
+  "codigo": "Ui",
+  "token": "[Ui]",
+  "componente": "兰"
+ },
+ {
+  "codigo": "Uj",
+  "token": "[Uj]",
+  "componente": "关"
+ },
+ {
+  "codigo": "Uk",
+  "token": "[Uk]",
+  "componente": "弟"
+ },
+ {
+  "codigo": "Ul",
+  "token": "[Ul]",
+  "componente": "单"
+ },
+ {
+  "codigo": "Um",
+  "token": "[Um]",
+  "componente": "半"
+ },
+ {
+  "codigo": "Un",
+  "token": "[Un]",
+  "componente": "兹"
+ },
+ {
+  "codigo": "Uo",
+  "token": "[Uo]",
+  "componente": "並"
+ },
+ {
+  "codigo": "Up",
+  "token": "[Up]",
+  "componente": "商"
+ },
+ {
+  "codigo": "Uq",
+  "token": "[Uq]",
+  "componente": "辛"
+ },
+ {
+  "codigo": "Ur",
+  "token": "[Ur]",
+  "componente": "兑"
+ },
+ {
+  "codigo": "Us",
+  "token": "[Us]",
+  "componente": "帝"
+ },
+ {
+  "codigo": "Ut",
+  "token": "[Ut]",
+  "componente": "首"
+ },
+ {
+  "codigo": "Uu",
+  "token": "[Uu]",
+  "componente": "立"
+ },
+ {
+  "codigo": "Uv",
+  "token": "[Uv]",
+  "componente": "兼"
+ },
+ {
+  "codigo": "Uw",
+  "token": "[Uw]",
+  "componente": "冫"
+ },
+ {
+  "codigo": "Ux",
+  "token": "[Ux]",
+  "componente": "北"
+ },
+ {
+  "codigo": "Uy",
+  "token": "[Uy]",
+  "componente": "门"
+ },
+ {
+  "codigo": "Uz",
+  "token": "[Uz]",
+  "componente": "产"
+ },
+ {
+  "codigo": "Va",
+  "token": "[Va]",
+  "componente": "局"
+ },
+ {
+  "codigo": "Vb",
+  "token": "[Vb]",
+  "componente": "鼠"
+ },
+ {
+  "codigo": "Vc",
+  "token": "[Vc]",
+  "componente": "即"
+ },
+ {
+  "codigo": "Vd",
+  "token": "[Vd]",
+  "componente": "隶"
+ },
+ {
+  "codigo": "Ve",
+  "token": "[Ve]",
+  "componente": "艮"
+ },
+ {
+  "codigo": "Vf",
+  "token": "[Vf]",
+  "componente": "肃"
+ },
+ {
+  "codigo": "Vg",
+  "token": "[Vg]",
+  "componente": "尹"
+ },
+ {
+  "codigo": "Vh",
+  "token": "[Vh]",
+  "componente": "叟"
+ },
+ {
+  "codigo": "Vi",
+  "token": "[Vi]",
+  "componente": "录"
+ },
+ {
+  "codigo": "Vk",
+  "token": "[Vk]",
+  "componente": "夌"
+ },
+ {
+  "codigo": "Vl",
+  "token": "[Vl]",
+  "componente": "孛"
+ },
+ {
+  "codigo": "Vm",
+  "token": "[Vm]",
+  "componente": "君"
+ },
+ {
+  "codigo": "Vn",
+  "token": "[Vn]",
+  "componente": "刀"
+ },
+ {
+  "codigo": "Vo",
+  "token": "[Vo]",
+  "componente": "犮"
+ },
+ {
+  "codigo": "Vp",
+  "token": "[Vp]",
+  "componente": "巛"
+ },
+ {
+  "codigo": "Vq",
+  "token": "[Vq]",
+  "componente": "丸"
+ },
+ {
+  "codigo": "Vr",
+  "token": "[Vr]",
+  "componente": "臼"
+ },
+ {
+  "codigo": "Vs",
+  "token": "[Vs]",
+  "componente": "𬎾"
+ },
+ {
+  "codigo": "Vt",
+  "token": "[Vt]",
+  "componente": "九"
+ },
+ {
+  "codigo": "Vu",
+  "token": "[Vu]",
+  "componente": "肀"
+ },
+ {
+  "codigo": "Vv",
+  "token": "[Vv]",
+  "componente": "女"
+ },
+ {
+  "codigo": "Vw",
+  "token": "[Vw]",
+  "componente": "彐"
+ },
+ {
+  "codigo": "Vx",
+  "token": "[Vx]",
+  "componente": "夏"
+ },
+ {
+  "codigo": "Vy",
+  "token": "[Vy]",
+  "componente": "刃"
+ },
+ {
+  "codigo": "Vz",
+  "token": "[Vz]",
+  "componente": "发"
+ },
+ {
+  "codigo": "Wa",
+  "token": "[Wa]",
+  "componente": "命"
+ },
+ {
+  "codigo": "Wb",
+  "token": "[Wb]",
+  "componente": "伞"
+ },
+ {
+  "codigo": "Wc",
+  "token": "[Wc]",
+  "componente": "公"
+ },
+ {
+  "codigo": "Wd",
+  "token": "[Wd]",
+  "componente": "亻"
+ },
+ {
+  "codigo": "We",
+  "token": "[We]",
+  "componente": "㐱"
+ },
+ {
+  "codigo": "Wf",
+  "token": "[Wf]",
+  "componente": "受"
+ },
+ {
+  "codigo": "Wg",
+  "token": "[Wg]",
+  "componente": "全"
+ },
+ {
+  "codigo": "Wh",
+  "token": "[Wh]",
+  "componente": "个"
+ },
+ {
+  "codigo": "Wi",
+  "token": "[Wi]",
+  "componente": "仑"
+ },
+ {
+  "codigo": "Wj",
+  "token": "[Wj]",
+  "componente": "介"
+ },
+ {
+  "codigo": "Wk",
+  "token": "[Wk]",
+  "componente": "亻彡"
+ },
+ {
+  "codigo": "Wl",
+  "token": "[Wl]",
+  "componente": "今"
+ },
+ {
+  "codigo": "Wm",
+  "token": "[Wm]",
+  "componente": "令"
+ },
+ {
+  "codigo": "Wn",
+  "token": "[Wn]",
+  "componente": "癶"
+ },
+ {
+  "codigo": "Wo",
+  "token": "[Wo]",
+  "componente": "仓"
+ },
+ {
+  "codigo": "Wp",
+  "token": "[Wp]",
+  "componente": "俞"
+ },
+ {
+  "codigo": "Wq",
+  "token": "[Wq]",
+  "componente": "父"
+ },
+ {
+  "codigo": "Wr",
+  "token": "[Wr]",
+  "componente": "佥"
+ },
+ {
+  "codigo": "Ws",
+  "token": "[Ws]",
+  "componente": "隹"
+ },
+ {
+  "codigo": "Wt",
+  "token": "[Wt]",
+  "componente": "八"
+ },
+ {
+  "codigo": "Wu",
+  "token": "[Wu]",
+  "componente": "𠂉"
+ },
+ {
+  "codigo": "Wv",
+  "token": "[Wv]",
+  "componente": "分"
+ },
+ {
+  "codigo": "Ww",
+  "token": "[Ww]",
+  "componente": "从"
+ },
+ {
+  "codigo": "Wx",
+  "token": "[Wx]",
+  "componente": "余"
+ },
+ {
+  "codigo": "Wy",
+  "token": "[Wy]",
+  "componente": "谷"
+ },
+ {
+  "codigo": "Wz",
+  "token": "[Wz]",
+  "componente": "人"
+ },
+ {
+  "codigo": "Xa",
+  "token": "[Xa]",
+  "componente": "忝"
+ },
+ {
+  "codigo": "Xb",
+  "token": "[Xb]",
+  "componente": "器"
+ },
+ {
+  "codigo": "Xc",
+  "token": "[Xc]",
+  "componente": "旨"
+ },
+ {
+  "codigo": "Xd",
+  "token": "[Xd]",
+  "componente": "贯"
+ },
+ {
+  "codigo": "Xe",
+  "token": "[Xe]",
+  "componente": "尞"
+ },
+ {
+  "codigo": "Xf",
+  "token": "[Xf]",
+  "componente": "纟"
+ },
+ {
+  "codigo": "Xf↑",
+  "token": "[Xf↑]",
+  "componente": "糹"
+ },
+ {
+  "codigo": "Xg",
+  "token": "[Xg]",
+  "componente": "母"
+ },
+ {
+  "codigo": "Xh",
+  "token": "[Xh]",
+  "componente": "啇"
+ },
+ {
+  "codigo": "Xi",
+  "token": "[Xi]",
+  "componente": "矞"
+ },
+ {
+  "codigo": "Xj",
+  "token": "[Xj]",
+  "componente": "弗"
+ },
+ {
+  "codigo": "Xk",
+  "token": "[Xk]",
+  "componente": "丝"
+ },
+ {
+  "codigo": "Xl",
+  "token": "[Xl]",
+  "componente": "糸"
+ },
+ {
+  "codigo": "Xm",
+  "token": "[Xm]",
+  "componente": "乑"
+ },
+ {
+  "codigo": "Xn",
+  "token": "[Xn]",
+  "componente": "幺"
+ },
+ {
+  "codigo": "Xo",
+  "token": "[Xo]",
+  "componente": "樊"
+ },
+ {
+  "codigo": "Xp",
+  "token": "[Xp]",
+  "componente": "巽"
+ },
+ {
+  "codigo": "Xq",
+  "token": "[Xq]",
+  "componente": "噩"
+ },
+ {
+  "codigo": "Xr",
+  "token": "[Xr]",
+  "componente": "乡"
+ },
+ {
+  "codigo": "Xs",
+  "token": "[Xs]",
+  "componente": "系"
+ },
+ {
+  "codigo": "Xt",
+  "token": "[Xt]",
+  "componente": "弓"
+ },
+ {
+  "codigo": "Xv",
+  "token": "[Xv]",
+  "componente": "卿"
+ },
+ {
+  "codigo": "Xx",
+  "token": "[Xx]",
+  "componente": "匕"
+ },
+ {
+  "codigo": "Xy",
+  "token": "[Xy]",
+  "componente": "舛"
+ },
+ {
+  "codigo": "Ya",
+  "token": "[Ya]",
+  "componente": "攴"
+ },
+ {
+  "codigo": "Yb",
+  "token": "[Yb]",
+  "componente": "永"
+ },
+ {
+  "codigo": "Yc",
+  "token": "[Yc]",
+  "componente": "充"
+ },
+ {
+  "codigo": "Yd",
+  "token": "[Yd]",
+  "componente": "亡"
+ },
+ {
+  "codigo": "Ye",
+  "token": "[Ye]",
+  "componente": "衣"
+ },
+ {
+  "codigo": "Yf",
+  "token": "[Yf]",
+  "componente": "广"
+ },
+ {
+  "codigo": "Yg",
+  "token": "[Yg]",
+  "componente": "讠"
+ },
+ {
+  "codigo": "Yh",
+  "token": "[Yh]",
+  "componente": "州"
+ },
+ {
+  "codigo": "Yi",
+  "token": "[Yi]",
+  "componente": "言"
+ },
+ {
+  "codigo": "Yj",
+  "token": "[Yj]",
+  "componente": "文"
+ },
+ {
+  "codigo": "Yk",
+  "token": "[Yk]",
+  "componente": "京"
+ },
+ {
+  "codigo": "Yl",
+  "token": "[Yl]",
+  "componente": "高"
+ },
+ {
+  "codigo": "Ym",
+  "token": "[Ym]",
+  "componente": "亠"
+ },
+ {
+  "codigo": "Yn",
+  "token": "[Yn]",
+  "componente": "巟"
+ },
+ {
+  "codigo": "Yo",
+  "token": "[Yo]",
+  "componente": "夜"
+ },
+ {
+  "codigo": "Yp",
+  "token": "[Yp]",
+  "componente": "亥"
+ },
+ {
+  "codigo": "Yq",
+  "token": "[Yq]",
+  "componente": "鹿"
+ },
+ {
+  "codigo": "Yr",
+  "token": "[Yr]",
+  "componente": "义"
+ },
+ {
+  "codigo": "Ys",
+  "token": "[Ys]",
+  "componente": "丶"
+ },
+ {
+  "codigo": "Yt",
+  "token": "[Yt]",
+  "componente": "齐"
+ },
+ {
+  "codigo": "Yu",
+  "token": "[Yu]",
+  "componente": "亦"
+ },
+ {
+  "codigo": "Yv",
+  "token": "[Yv]",
+  "componente": "良"
+ },
+ {
+  "codigo": "Yw",
+  "token": "[Yw]",
+  "componente": "六"
+ },
+ {
+  "codigo": "Yx",
+  "token": "[Yx]",
+  "componente": "率"
+ },
+ {
+  "codigo": "Yy",
+  "token": "[Yy]",
+  "componente": "方"
+ },
+ {
+  "codigo": "Yz",
+  "token": "[Yz]",
+  "componente": "主"
+ },
+ {
+  "codigo": "Za",
+  "token": "[Za]",
+  "componente": "巫"
+ },
+ {
+  "codigo": "Zb",
+  "token": "[Zb]",
+  "componente": "龴"
+ },
+ {
+  "codigo": "Zc",
+  "token": "[Zc]",
+  "componente": "囊"
+ },
+ {
+  "codigo": "Zd",
+  "token": "[Zd]",
+  "componente": "危"
+ },
+ {
+  "codigo": "Ze",
+  "token": "[Ze]",
+  "componente": "告"
+ },
+ {
+  "codigo": "Zf",
+  "token": "[Zf]",
+  "componente": "再"
+ },
+ {
+  "codigo": "Zg",
+  "token": "[Zg]",
+  "componente": "死"
+ },
+ {
+  "codigo": "Zi",
+  "token": "[Zi]",
+  "componente": "㐫"
+ },
+ {
+  "codigo": "Zj",
+  "token": "[Zj]",
+  "componente": "孝"
+ },
+ {
+  "codigo": "Zk",
+  "token": "[Zk]",
+  "componente": "豆"
+ },
+ {
+  "codigo": "Zl",
+  "token": "[Zl]",
+  "componente": "丧"
+ },
+ {
+  "codigo": "Zm",
+  "token": "[Zm]",
+  "componente": "龰"
+ },
+ {
+  "codigo": "Zn",
+  "token": "[Zn]",
+  "componente": "凿"
+ },
+ {
+  "codigo": "Zo",
+  "token": "[Zo]",
+  "componente": "总"
+ },
+ {
+  "codigo": "Zp",
+  "token": "[Zp]",
+  "componente": "嚣"
+ },
+ {
+  "codigo": "Zq",
+  "token": "[Zq]",
+  "componente": "弃"
+ },
+ {
+  "codigo": "Zr",
+  "token": "[Zr]",
+  "componente": "声"
+ },
+ {
+  "codigo": "Zs",
+  "token": "[Zs]",
+  "componente": "夷"
+ },
+ {
+  "codigo": "Zt",
+  "token": "[Zt]",
+  "componente": "寿"
+ },
+ {
+  "codigo": "Zv",
+  "token": "[Zv]",
+  "componente": "襄"
+ },
+ {
+  "codigo": "Zw",
+  "token": "[Zw]",
+  "componente": "坐"
+ },
+ {
+  "codigo": "Zx",
+  "token": "[Zx]",
+  "componente": "戉"
+ },
+ {
+  "codigo": "Zy",
+  "token": "[Zy]",
+  "componente": "亢"
+ },
+ {
+  "codigo": "Zz",
+  "token": "[Zz]",
+  "componente": "罕"
+ }
+]

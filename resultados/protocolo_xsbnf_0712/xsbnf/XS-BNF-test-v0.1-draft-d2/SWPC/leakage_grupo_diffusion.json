@@ -1,0 +1,54 @@
+{
+  "name": "Grupo Diffusion, SWPC: base SWPC + dados de treino (caracteres, braços A/A_esp)",
+  "sources": [
+    "SWPC: 3870 caracteres (swpc.xlsx)",
+    "SFT: 2900 itens, 5800 exemplos (treino_SWPC.jsonl)"
+  ],
+  "items": {
+    "SWPC-T2-A01": "exact",
+    "SWPC-T3-A01": "exact",
+    "SWPC-T2-A02": "exact",
+    "SWPC-T3-A02": "exact",
+    "SWPC-T2-A05": "exact",
+    "SWPC-T3-A05": "exact",
+    "SWPC-T2-A06": "exact",
+    "SWPC-T3-A06": "exact",
+    "SWPC-T2-A07": "exact",
+    "SWPC-T3-A07": "exact",
+    "SWPC-T2-A16": "exact",
+    "SWPC-T3-A16": "exact",
+    "SWPC-T2-A17": "exact",
+    "SWPC-T3-A17": "exact",
+    "SWPC-T2-A20": "exact",
+    "SWPC-T3-A20": "exact",
+    "SWPC-T2-A21": "exact",
+    "SWPC-T3-A21": "exact",
+    "SWPC-T2-A22": "exact",
+    "SWPC-T3-A22": "exact",
+    "SWPC-T4-A23": "exact",
+    "SWPC-T4-A24": "exact",
+    "SWPC-T4-A26": "exact",
+    "SWPC-T2-A30": "exact",
+    "SWPC-T3-A30": "exact",
+    "SWPC-T2-A31": "exact",
+    "SWPC-T3-A31": "exact",
+    "SWPC-T2-A32": "exact",
+    "SWPC-T3-A32": "exact",
+    "SWPC-T2-A33": "exact",
+    "SWPC-T3-A33": "exact"
+  },
+  "counts": {
+    "SWPC T2": {
+      "retirados (exato)": 14,
+      "mantidos": 13
+    },
+    "SWPC T3": {
+      "retirados (exato)": 42,
+      "mantidos": 39
+    },
+    "SWPC T4": {
+      "marcados (exact)": 12,
+      "mantidos": 16
+    }
+  }
+}

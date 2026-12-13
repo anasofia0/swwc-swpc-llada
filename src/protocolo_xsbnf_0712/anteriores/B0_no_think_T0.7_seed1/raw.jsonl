@@ -1,0 +1,136 @@
+{"item_id": "SWPC-T2-A01", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "呆 = TB/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A01", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "呆 = EL", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A01", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "呆 = TB/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A01", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "呆 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A02", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "杏 = TB/木", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A02", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "杏 = TB", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A02", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "杏 = TB/木", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A02", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "杏 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A03", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旮 = DB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A03", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旮 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A03", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旮 = TB/日月", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A03", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旮 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A04", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旯 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A04", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旯 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A04", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旯 = TB/日月", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A04", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "旯 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A05", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "含 = HC/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A05", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "含 = EL", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A05", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "含 = HC/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A05", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "含 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A06", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "吟 = HC/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A06", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "吟 = formula", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A06", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "吟 = LR/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A06", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "吟 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A07", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "加 = TB", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A07", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "加 = TB", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A07", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "加 = TB/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A07", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "加 = TB", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A08", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叻 = DB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A08", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叻 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A08", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叻 = TB/戌", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A08", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叻 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A09", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "犇 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A09", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "犇 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A09", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "犇 = TB/戌", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A09", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "犇 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A10", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "猋 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A10", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "猋 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A10", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "猋 = TB/戌", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A10", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "猋 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A11", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "骉 = DT", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A11", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "骉 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A11", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "骉 = HC/马", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A11", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "骉 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A12", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "毳 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A12", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "毳 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A12", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "毳 = TB/TB", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A12", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "毳 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A13", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "皛 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A13", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "皛 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A13", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "皛 = TB/TB", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A13", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "皛 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A14", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "掱 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A14", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "掱 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A14", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "掱 = TB/手", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A14", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "掱 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A15", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "朤 = DB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A15", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "朤 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A15", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "朤 = TB/日月", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A15", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "朤 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A16", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "燚 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A16", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "燚 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A16", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "燚 = HC/火", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A16", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "燚 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A17", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叕 = DB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A17", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叕 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A17", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叕 = TB/戌", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A17", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "叕 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A18", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "璪 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A18", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "璪 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A18", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "璪 = HC/王", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A18", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "璪 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A19", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "缲 = HC", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A19", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "缲 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A19", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "缲 = TB/绞", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A19", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "缲 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A20", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "惙 = /", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A20", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "惙 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T3-A20", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "惙 = TB/戌", "n_tokens": 6, "hit_limit": false}
+{"item_id": "SWPC-T3-A20", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "惙 = TB", "n_tokens": 4, "hit_limit": false}
+{"item_id": "SWPC-T2-A21", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "啄 = HC/口", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A21", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "啄 = TB", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A21", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "啄 = TB/鸟", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A21", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "啄 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T2-A22", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "藻 = TB/草", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A22", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "藻 = formula", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T3-A22", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "藻 = TB/�", "n_tokens": 5, "hit_limit": false}
+{"item_id": "SWPC-T3-A22", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "藻 = ET", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A23", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "树 = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A23", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = ?", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A23", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A23", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "木 = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A24", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "？ = TB/<LR/<X,X>,LR/<X,X>>", "n_tokens": 14, "hit_limit": false}
+{"item_id": "SWPC-T4-A24", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = ?", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A24", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<LR/<X,X>,LR/<X,X>>", "n_tokens": 14, "hit_limit": false}
+{"item_id": "SWPC-T4-A24", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<LR/<X,X>,LR/<X,X>>", "n_tokens": 14, "hit_limit": false}
+{"item_id": "SWPC-T4-A25", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "田 = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A25", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = ?", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A25", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A25", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A26", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A26", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = 日", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A26", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A26", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A27", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A27", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A27", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A27", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB/<X,LR/<X,X>>", "n_tokens": 11, "hit_limit": false}
+{"item_id": "SWPC-T4-A28", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB‡<LR/<X,X>,X>", "n_tokens": 13, "hit_limit": false}
+{"item_id": "SWPC-T4-A28", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = ?", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A28", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB‡<LR/<X,X>,X>", "n_tokens": 13, "hit_limit": false}
+{"item_id": "SWPC-T4-A28", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = TB‡<LR/<X,X>,X>", "n_tokens": 13, "hit_limit": false}
+{"item_id": "SWPC-T4-A29", "phrasing": "EN-A", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "汉字 = LR‡<田,田>", "n_tokens": 10, "hit_limit": false}
+{"item_id": "SWPC-T4-A29", "phrasing": "EN-B", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "character = ?", "n_tokens": 3, "hit_limit": false}
+{"item_id": "SWPC-T4-A29", "phrasing": "ZH", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = LR‡<田,田>", "n_tokens": 10, "hit_limit": false}
+{"item_id": "SWPC-T4-A29", "phrasing": "PT", "set": "T4", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "? = LR‡<X,X>", "n_tokens": 9, "hit_limit": false}
+{"item_id": "SWPC-T2-A30", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A30", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A30", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A30", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T2-A31", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A31", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A31", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "INVALID", "n_tokens": 1, "hit_limit": false}
+{"item_id": "SWPC-T3-A31", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: VALID; 修正: TB/<日,木>", "n_tokens": 14, "hit_limit": false}
+{"item_id": "SWPC-T2-A32", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A32", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A32", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "INVALID", "n_tokens": 1, "hit_limit": false}
+{"item_id": "SWPC-T3-A32", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: VALID; 修正: -", "n_tokens": 9, "hit_limit": false}
+{"item_id": "SWPC-T2-A33", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A33", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A33", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "INVALID", "n_tokens": 1, "hit_limit": false}
+{"item_id": "SWPC-T3-A33", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: VALID; 修正: LR/<口,今>", "n_tokens": 14, "hit_limit": false}
+{"item_id": "SWPC-T2-A34", "phrasing": "EN-A", "set": "T2", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A34", "phrasing": "EN-B", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: INVALID; 修正: -", "n_tokens": 8, "hit_limit": false}
+{"item_id": "SWPC-T3-A34", "phrasing": "ZH", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: VALID; 修正: -", "n_tokens": 9, "hit_limit": false}
+{"item_id": "SWPC-T3-A34", "phrasing": "PT", "set": "T3", "model": "B0", "mode": "no_think", "seed": 1, "temperature": 0.7, "raw_output": "判断: VALID; 修正: -", "n_tokens": 9, "hit_limit": false}

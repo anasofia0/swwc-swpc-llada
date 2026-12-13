@@ -1,0 +1,14 @@
+model: llada_cod_tok_h_s0
+base_model: GSAI-ML/LLaDA-8B-Instruct
+checkpoint: /content/drive/MyDrive/swpc_codigos/codigos/runs/llada_cod_tok_h_s0
+mode: no_think
+seed: 0
+temperature: 0.0
+decoding: {sampler: low-confidence remasking, canvas_tokens: 512, block_length: 32, steps_per_block: 32, stop: after the block containing EOS}
+hardware: "1x NVIDIA A100-SXM4-80GB, torch.bfloat16"
+testset_version: XS-BNF-test-v0.1-draft-d2
+testset_sha256:
+  swpc_XS-BNF-test-v0.1-draft-d2.jsonl: d1fe06c1057caa37252c689487ff9c0bab05720111a41e2064d192d433da4867
+  swwc_XS-BNF-test-v0.1-draft-d2.jsonl: e918db42413235861771a9080b0dff9c7209fc77295621b4b6c84856d4307340
+  swpc_code_table.tsv: 41583bc396ba59eb6d7a639e048d938669e2be1cebb5d52f8f3afab885463042
+  gold_changes.md: 97654b8de453c421bb45b5f4dd25981440394fd698152fea89e7d0219b5bab16

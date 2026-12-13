@@ -1,0 +1,81 @@
+{
+  "name": "bases SWPC (17/11 corrigida) e SWWC 3000 v2.2",
+  "sources": [
+    "SWPC: 3870 caracteres (swpc_corr.xlsx)",
+    "SWWC: 3001 palavras (swwc.xlsx)"
+  ],
+  "items": {
+    "SWPC-T2-A01": "exact",
+    "SWPC-T3-A01": "exact",
+    "SWPC-T2-A02": "exact",
+    "SWPC-T3-A02": "exact",
+    "SWPC-T2-A05": "exact",
+    "SWPC-T3-A05": "exact",
+    "SWPC-T2-A06": "exact",
+    "SWPC-T3-A06": "exact",
+    "SWPC-T2-A07": "exact",
+    "SWPC-T3-A07": "exact",
+    "SWPC-T2-A16": "exact",
+    "SWPC-T3-A16": "exact",
+    "SWPC-T2-A17": "exact",
+    "SWPC-T3-A17": "exact",
+    "SWPC-T2-A20": "exact",
+    "SWPC-T3-A20": "exact",
+    "SWPC-T2-A21": "exact",
+    "SWPC-T3-A21": "exact",
+    "SWPC-T2-A22": "exact",
+    "SWPC-T3-A22": "exact",
+    "SWPC-T4-A23": "exact",
+    "SWPC-T4-A24": "exact",
+    "SWPC-T4-A26": "exact",
+    "SWPC-T2-A30": "exact",
+    "SWPC-T3-A30": "exact",
+    "SWPC-T2-A31": "exact",
+    "SWPC-T3-A31": "exact",
+    "SWPC-T2-A32": "exact",
+    "SWPC-T3-A32": "exact",
+    "SWPC-T2-A33": "exact",
+    "SWPC-T3-A33": "exact",
+    "SWWC-T2-B06": "exact",
+    "SWWC-T3-B06": "exact",
+    "SWWC-T2-B07": "exact",
+    "SWWC-T3-B07": "exact",
+    "SWWC-T2-B11": "exact",
+    "SWWC-T3-B11": "exact",
+    "SWWC-T2-B12": "exact",
+    "SWWC-T3-B12": "exact",
+    "SWWC-T2-B22": "exact",
+    "SWWC-T3-B22": "exact",
+    "SWWC-T2-B24": "exact",
+    "SWWC-T3-B24": "exact",
+    "SWWC-T2-B32": "exact",
+    "SWWC-T3-B32": "exact",
+    "SWWC-T2-B35": "exact",
+    "SWWC-T3-B35": "exact"
+  },
+  "counts": {
+    "SWPC T2": {
+      "retirados (exato)": 14,
+      "mantidos": 13
+    },
+    "SWPC T3": {
+      "retirados (exato)": 42,
+      "mantidos": 39
+    },
+    "SWPC T4": {
+      "marcados (exact)": 12,
+      "mantidos": 16
+    },
+    "SWWC T2": {
+      "mantidos": 29,
+      "retirados (exato)": 8
+    },
+    "SWWC T3": {
+      "mantidos": 87,
+      "retirados (exato)": 24
+    },
+    "SWWC T5": {
+      "mantidos": 20
+    }
+  }
+}

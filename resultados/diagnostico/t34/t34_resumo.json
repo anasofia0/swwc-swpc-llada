@@ -1,0 +1,44 @@
+{
+ "reservado_op": {
+  "n": 312,
+  "top1": 191,
+  "top5": 305,
+  "top20": 311,
+  "inteiro": 174
+ },
+ "reservado_c0": {
+  "n": 293,
+  "top1": 159,
+  "top5": 218,
+  "top20": 250,
+  "inteiro": 157
+ },
+ "reservado_c1": {
+  "n": 212,
+  "top1": 41,
+  "top5": 76,
+  "top20": 133,
+  "inteiro": 41
+ },
+ "teto_op": {
+  "n": 300,
+  "top1": 246,
+  "top5": 298,
+  "top20": 300,
+  "inteiro": 232
+ },
+ "teto_c0": {
+  "n": 286,
+  "top1": 239,
+  "top5": 282,
+  "top20": 286,
+  "inteiro": 237
+ },
+ "teto_c1": {
+  "n": 195,
+  "top1": 158,
+  "top5": 186,
+  "top20": 190,
+  "inteiro": 156
+ }
+}
